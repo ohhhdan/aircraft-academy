@@ -14,6 +14,7 @@ import { useMedia } from '../context/MediaContext';
 import { aircraft, getAircraftById, pickRandom, shuffle } from '../utils/data';
 import { getNodeById, XP_PER_CORRECT } from '../content/lessonPath';
 import { spotterLearnMore, spotterTell } from '../utils/learnMore';
+import { variantGroups, type Variant } from '../utils/variants';
 import type { Aircraft, CategoryGroup } from '../types';
 
 type Mode = 'easy' | 'hard';
@@ -31,6 +32,10 @@ interface AnswerFeedback {
 }
 
 const MAX_ATTEMPTS = 3;
+
+function tellLine(mode: Mode, tell: string) {
+  return mode === 'hard' ? tell : `Spot it by the ${tell}.`;
+}
 
 export function SpotterPage() {
   const [params] = useSearchParams();
@@ -59,6 +64,7 @@ export function SpotterPage() {
   const [current, setCurrent] = useState<Aircraft | null>(null);
   const [options, setOptions] = useState<Aircraft[]>([]);
   const [variantOptions, setVariantOptions] = useState<string[]>([]);
+  const [variant, setVariant] = useState<Variant | null>(null);
   const [answered, setAnswered] = useState(false);
   const [chosen, setChosen] = useState<string | null>(null);
   const [feedback, setFeedback] = useState<AnswerFeedback | null>(null);
@@ -71,9 +77,12 @@ export function SpotterPage() {
   const [attempts, setAttempts] = useState(0);
   const [eliminated, setEliminated] = useState<string[]>([]);
   const [revealCorrect, setRevealCorrect] = useState(false);
-  const totalRounds = practiceMistakes
-    ? Math.min(10, Math.max(4, state.mistakeAircraftIds.length || 8))
-    : node?.sessionSize ?? 10;
+  const familyGroup = variantGroups.find((g) => g.id === params.get('family'));
+  const totalRounds = familyGroup
+    ? Math.min(10, familyGroup.variants.length * 2)
+    : practiceMistakes
+      ? Math.min(10, Math.max(4, state.mistakeAircraftIds.length || 8))
+      : node?.sessionSize ?? 10;
 
   const pool = useMemo(() => {
     if (practiceMistakes && state.mistakeAircraftIds.length > 0) {
@@ -95,14 +104,14 @@ export function SpotterPage() {
   const correctAnswer = current
     ? mode === 'easy'
       ? current.family
-      : current.variants[0]
+      : variant?.name ?? ''
     : '';
 
   const photo = useMemo(() => {
     if (!current) return null;
-    const variant = mode === 'hard' ? current.variants[0] : undefined;
-    return getSpotPhoto(current, variant);
-  }, [current, mode, getSpotPhoto]);
+    if (mode === 'hard') return variant ? { url: variant.image, attribution: '' } : null;
+    return getSpotPhoto(current);
+  }, [current, mode, variant, getSpotPhoto]);
 
   const [photoState, setPhotoState] = useState<{ url: string; ok: boolean } | null>(null);
   const feedbackRef = useRef<HTMLDivElement>(null);
@@ -139,6 +148,30 @@ export function SpotterPage() {
   };
 
   const startRound = useCallback(() => {
+    if (mode === 'hard') {
+      // One family per question, so every wrong answer is a close relative
+      const inCategory = variantGroups.filter((g) =>
+        g.aircraftIds.some((id) => getAircraftById(id)?.categoryGroup === groupParam)
+      );
+      const groups = familyGroup ? [familyGroup] : inCategory.length ? inCategory : variantGroups;
+      const group = shuffle(groups)[0];
+      const next = shuffle(group.variants.filter((v) => v.name !== variant?.name))[0];
+      const others = pickRandom(
+        group.variants.filter((v) => v.name !== next.name),
+        3
+      );
+      setVariant(next);
+      setCurrent(getAircraftById(group.aircraftIds[0]) ?? null);
+      setVariantOptions(shuffle([next, ...others]).map((v) => v.name));
+      setLostLifeThisQuestion(false);
+      setAttempts(0);
+      setEliminated([]);
+      setRevealCorrect(false);
+      resetQuestion();
+      setPhase('exercise');
+      startExercise('spotter');
+      return;
+    }
     // Prefer unresolved mistakes first when practicing weak spots
     let target: Aircraft;
     if (practiceMistakes && state.mistakeAircraftIds.length > 0) {
@@ -164,13 +197,6 @@ export function SpotterPage() {
     }
     setCurrent(target);
     setOptions(shuffle([target, ...distractors.slice(0, 3)]));
-    if (mode === 'hard') {
-      const wrongVariants = pickRandom(
-        pool.filter((a) => a.id !== target.id),
-        3
-      ).flatMap((a) => a.variants.slice(0, 1));
-      setVariantOptions(shuffle([target.variants[0], ...wrongVariants.slice(0, 3)]));
-    }
     setLostLifeThisQuestion(false);
     setAttempts(0);
     setEliminated([]);
@@ -178,7 +204,7 @@ export function SpotterPage() {
     resetQuestion();
     setPhase('exercise');
     startExercise('spotter');
-  }, [mode, startExercise, resetQuestion, pool, practiceMistakes, state.mistakeAircraftIds]);
+  }, [mode, startExercise, resetQuestion, pool, practiceMistakes, state.mistakeAircraftIds, familyGroup, groupParam, variant]);
 
   const handleAnswer = (answer: string) => {
     if (answered || !current || eliminated.includes(answer)) return;
@@ -195,12 +221,12 @@ export function SpotterPage() {
         setXpPop((n) => n + 1);
         clearMistake(current.id);
       }
-      const tell = spotterTell(current);
-      const nick = current.nickname ? `"${current.nickname}". ` : '';
+      const tell = mode === 'hard' && variant ? variant.tell : spotterTell(current);
+      const nick = mode === 'easy' && current.nickname ? `"${current.nickname}". ` : '';
       setFeedback({
         ok: true,
         xp: firstTry ? XP_PER_CORRECT : undefined,
-        explanation: `This is the ${correctAnswer}. ${nick}Logged. Spot it by the ${tell}.`,
+        explanation: `This is the ${correctAnswer}. ${nick}Logged. ${tellLine(mode, tell)}`,
       });
       return;
     }
@@ -214,14 +240,14 @@ export function SpotterPage() {
       recordMistake(current.id);
     }
 
-    const tell = spotterTell(current);
+    const tell = mode === 'hard' && variant ? variant.tell : spotterTell(current);
     if (nextAttempts >= MAX_ATTEMPTS) {
       setRevealCorrect(true);
       setFeedback({
         ok: false,
         canAdvance: true,
-        explanation: `The answer is ${correctAnswer}. You chose ${answer}. Spot it by the ${tell}.`,
-        learnMore: spotterLearnMore(current, preferences.showLearnLinks),
+        explanation: `The answer is ${correctAnswer}. You chose ${answer}. ${tellLine(mode, tell)}`,
+        learnMore: mode === 'easy' ? spotterLearnMore(current, preferences.showLearnLinks) : undefined,
       });
     } else if (nextAttempts === 1) {
       setFeedback({
@@ -233,7 +259,7 @@ export function SpotterPage() {
       setFeedback({
         ok: false,
         canRetry: true,
-        explanation: `Hint: look for ${tell}.`,
+        explanation: mode === 'hard' ? `Hint: ${tell}` : `Hint: look for ${tell}.`,
       });
     }
   };
@@ -248,12 +274,12 @@ export function SpotterPage() {
     setRevealCorrect(true);
     setAnswered(true);
     setAttempts(MAX_ATTEMPTS);
-    const tell = spotterTell(current);
+    const tell = mode === 'hard' && variant ? variant.tell : spotterTell(current);
     setFeedback({
       ok: false,
       canAdvance: true,
-      explanation: `The answer is ${correctAnswer}. Spot it by the ${tell}. (0 XP)`,
-      learnMore: spotterLearnMore(current, preferences.showLearnLinks),
+      explanation: `The answer is ${correctAnswer}. ${tellLine(mode, tell)} (0 XP)`,
+      learnMore: mode === 'easy' ? spotterLearnMore(current, preferences.showLearnLinks) : undefined,
     });
   };
 
@@ -301,7 +327,7 @@ export function SpotterPage() {
           <div className="timestamp">How it works</div>
           Study the photo, then choose the aircraft name from the four options.
           {mode === 'hard'
-            ? ' Pick the exact variant (for example 737-800 vs MAX).'
+            ? ` Pick the exact variant${familyGroup ? ` of the ${familyGroup.title}` : ''} (for example 737-800 vs MAX 8).`
             : ' Name the type (for example Boeing 737 or Airbus A320).'}
           {' '}
           You get up to three tries. The correct answer is only shown after the third miss, or when you tap Show answer (0 XP).
