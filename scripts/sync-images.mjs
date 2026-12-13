@@ -333,7 +333,9 @@ function main() {
   const aliasIndex = buildAliasIndex(aircraft);
   const norebbo = loadNorebboCatalog();
   const norebboIndex = buildNorebboIndex(norebbo);
-  const files = walkImages(IMAGES_DIR);
+  // Files the downloader saved under the wrong aircraft name (see blocked-images.json)
+  const blocked = new Set(JSON.parse(readFileSync(join(__dirname, 'blocked-images.json'), 'utf8')));
+  const files = walkImages(IMAGES_DIR).filter((f) => !blocked.has(f.rel.split('/').pop()));
 
   if (!existsSync(IMAGES_DIR)) {
     mkdirSync(IMAGES_DIR, { recursive: true });

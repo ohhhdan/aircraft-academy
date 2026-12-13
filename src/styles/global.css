@@ -1091,6 +1091,47 @@ button {
   object-fit: cover;
 }
 
+/* Quiz: size the picture so it and the answers share one screen */
+.photo-frame--quiz {
+  aspect-ratio: auto;
+  height: clamp(180px, calc(100dvh - 450px), 420px);
+  background: #fff;
+}
+
+.photo-frame--quiz img {
+  object-fit: contain;
+}
+
+.photo-fallback {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px;
+  text-align: center;
+  color: var(--ink-muted);
+}
+
+@media (min-width: 600px) {
+  .option-grid--quiz {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Phones stack the four answers, so the picture gets less height */
+@media (max-width: 599px) {
+  .photo-frame--quiz {
+    height: clamp(160px, calc(100dvh - 510px), 300px);
+  }
+}
+
+/* Keep feedback clear of the fixed bottom nav when scrolled into view */
+.quiz-feedback-anchor {
+  scroll-margin-bottom: 90px;
+}
+
 
 /* ——— Deep dive ——— */
 

@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useApp } from '../context/AppContext';
 import type { LessonCompleteResult } from '../context/AppContext';
@@ -103,6 +103,22 @@ export function SpotterPage() {
     const variant = mode === 'hard' ? current.variants[0] : undefined;
     return getSpotPhoto(current, variant);
   }, [current, mode, getSpotPhoto]);
+
+  const [photoState, setPhotoState] = useState<{ url: string; ok: boolean } | null>(null);
+  const feedbackRef = useRef<HTMLDivElement>(null);
+  const photoReady = Boolean(photo?.url) && photoState?.url === photo?.url && photoState?.ok === true;
+  const photoFailed =
+    Boolean(photo) && (!photo?.url || (photoState?.url === photo.url && photoState?.ok === false));
+
+  // Start every question (and the setup and result screens) at the top
+  useLayoutEffect(() => {
+    window.scrollTo(0, 0);
+  }, [phase, round, current]);
+
+  // Bring the answer feedback into view if it lands below the fold
+  useEffect(() => {
+    if (feedback) feedbackRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }, [feedback]);
 
   const resetQuestion = useCallback(() => {
     setAnswered(false);
@@ -358,17 +374,28 @@ export function SpotterPage() {
         {round + 1} / {totalRounds}
       </div>
 
-      <div className="photo-frame">
-        {photo.url ? (
-          <img src={photo.url} alt="Aircraft for identification" />
-        ) : (
-          <div className="text-muted" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100%' }}>
-            Photo pending
+      <div className="photo-frame photo-frame--quiz">
+        {photoFailed ? (
+          <div className="photo-fallback" role="alert">
+            <p>This picture didn&apos;t load. Skipping it won&apos;t cost a heart.</p>
+            {!answered && attempts === 0 && (
+              <button type="button" className="btn btn-secondary pressable" onClick={startRound}>
+                Skip this picture
+              </button>
+            )}
           </div>
+        ) : (
+          <img
+            key={photo.url}
+            src={photo.url}
+            alt="Aircraft for identification"
+            onLoad={() => setPhotoState({ url: photo.url, ok: true })}
+            onError={() => setPhotoState({ url: photo.url, ok: false })}
+          />
         )}
       </div>
 
-      <div className="option-grid" style={{ marginTop: 20 }}>
+      <div className="option-grid option-grid--quiz">
         {mode === 'easy'
           ? options.map((ac) => {
               const mark = optionMark(ac.family);
@@ -378,7 +405,7 @@ export function SpotterPage() {
                   type="button"
                   className={optionBtnClass(mark)}
                   onClick={() => handleAnswer(ac.family)}
-                  disabled={answered || eliminated.includes(ac.family)}
+                  disabled={!photoReady || answered || eliminated.includes(ac.family)}
                 >
                   <OptionContent label={ac.family} state={mark} />
                 </button>
@@ -392,7 +419,7 @@ export function SpotterPage() {
                   type="button"
                   className={optionBtnClass(mark)}
                   onClick={() => handleAnswer(v)}
-                  disabled={answered || eliminated.includes(v)}
+                  disabled={!photoReady || answered || eliminated.includes(v)}
                 >
                   <OptionContent label={v} state={mark} />
                 </button>
@@ -401,6 +428,7 @@ export function SpotterPage() {
       </div>
 
       {feedback && (
+        <div ref={feedbackRef} className="quiz-feedback-anchor">
         <QuizFeedback
           correct={feedback.ok}
           explanation={feedback.explanation}
@@ -411,8 +439,9 @@ export function SpotterPage() {
           onShowAnswer={feedback.canRetry && !revealCorrect ? showAnswer : undefined}
           nextLabel={round + 1 >= totalRounds ? 'Claim XP →' : 'Next →'}
         />
+        </div>
       )}
-      {!feedback && !revealCorrect && (
+      {!feedback && !revealCorrect && !photoFailed && (
         <div style={{ marginTop: 16 }}>
           <button type="button" className="btn btn-secondary pressable" onClick={showAnswer}>
             Show answer (0 XP)
