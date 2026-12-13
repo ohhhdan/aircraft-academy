@@ -1,0 +1,224 @@
+/* Material 3 theme layer. Loaded after global.css; remove the import in main.tsx to revert. */
+:root {
+  --md-primary: #006a6a;
+  --md-on-primary: #ffffff;
+  --md-primary-container: #9cf1f0;
+  --md-on-primary-container: #002020;
+  --md-secondary-container: #cce8e7;
+  --md-on-secondary-container: #051f1f;
+  --md-tertiary: #8b5000;
+  --md-surface: #f4fbfa;
+  --md-surface-low: #eff5f4;
+  --md-surface-container: #e9efee;
+  --md-surface-high: #e3e9e9;
+  --md-on-surface: #161d1d;
+  --md-on-surface-variant: #3f4948;
+  --md-outline: #6f7979;
+  --md-outline-variant: #bec9c8;
+  --md-error: #ba1a1a;
+  --md-error-container: #ffdad6;
+  --md-success: #2e6b3c;
+  --md-success-container: #cdefd0;
+  --md-shadow-1: 0 1px 2px rgb(0 0 0 / 0.18), 0 1px 3px 1px rgb(0 0 0 / 0.08);
+
+  /* Map the app's existing tokens onto Material roles */
+  --paper: var(--md-surface);
+  --surface: #ffffff;
+  --surface-warm: var(--md-surface-low);
+  --surface-hover: var(--md-surface-container);
+  --surface-locked: var(--md-surface-low);
+  --surface-image: #ffffff;
+  --module-locked: var(--md-surface-low);
+  --ink: var(--md-on-surface);
+  --ink-muted: var(--md-on-surface-variant);
+  --ink-faint: var(--md-on-surface-variant);
+  --locked-text: var(--md-outline);
+  --ochre: var(--md-primary);
+  --ochre-hover: #005252;
+  --teal: var(--md-primary);
+  --teal-hover: #005252;
+  --cream: var(--md-on-primary);
+  --green: var(--md-success);
+  --green-dark: #155226;
+  --green-bg: var(--md-success-container);
+  --green-bg-soft: #e3f6e4;
+  --brick: var(--md-error);
+  --brick-dark: #93000a;
+  --brick-bg: var(--md-error-container);
+  --brick-bg-soft: #ffedea;
+  --line-subtle: var(--md-outline-variant);
+  --line-locked: var(--md-outline-variant);
+  --dashed-plate: var(--md-outline-variant);
+  --dashed-empty: var(--md-outline-variant);
+  --font-serif: 'Roboto', system-ui, sans-serif;
+  --font-sans: 'Roboto', system-ui, sans-serif;
+  --font-mono: 'Roboto', system-ui, sans-serif;
+  --shadow: none;
+  --shadow-sm: none;
+  --shadow-dark: none;
+  --radius-card: 12px;
+  --radius-btn: 999px;
+}
+
+/* Type: sentence case, no tracked-out capitals */
+h1, h2, h3, h4 { font-weight: 500; }
+.mono, .eyebrow, .eyebrow-teal, .path-hud-label, .path-cover-kicker, .path-cover-line,
+.path-unit-kicker, .path-unit-difficulty, .path-modal-kicker, .timestamp,
+.feedback-banner-head, .engine-section h4, .nav-item {
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+.eyebrow, .eyebrow-teal { font-size: 14px; font-weight: 500; margin-bottom: 4px; }
+
+/* Top app bar */
+.top-bar { background: var(--md-surface); border-bottom: 0; }
+.top-bar-inner { padding: 8px 20px; }
+.top-bar-mark { border: 0; border-radius: 12px; background: var(--md-primary); box-shadow: none; }
+.top-bar-sub { display: none; }
+.top-bar-title { font-size: 20px; font-weight: 500; }
+.top-bar-link, .top-stat, .top-hearts, .user-profile-trigger {
+  border: 0;
+  box-shadow: none;
+  border-radius: 999px;
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+.top-bar-link:hover, .user-profile-trigger:hover { background: var(--md-surface-high); }
+
+/* Buttons: filled, tonal, outlined */
+.btn {
+  min-height: 40px;
+  padding: 10px 24px;
+  border: 0;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: none;
+}
+.btn-primary, .btn-teal { background: var(--md-primary); color: var(--md-on-primary); box-shadow: none; }
+.btn-primary:hover:not(:disabled), .btn-teal:hover:not(:disabled) { box-shadow: var(--md-shadow-1); }
+.btn-secondary {
+  background: transparent;
+  color: var(--md-primary);
+  border: 1px solid var(--md-outline);
+  box-shadow: none;
+}
+.btn-secondary:hover:not(:disabled) { background: rgb(0 106 106 / 0.08); }
+.pressable:active:not(:disabled) { transform: none; box-shadow: none !important; }
+:focus-visible { outline: 3px solid var(--md-primary); outline-offset: 2px; }
+
+/* Cards */
+.card, .module-card, .ref-card, .comparison-card, .user-profile-panel, .path-modal,
+.path-node-btn, .path-hud, .path-cover, .path-unit-banner, .wire-copy, .admin-card {
+  border: 0;
+  border-radius: 12px;
+  box-shadow: none;
+  background: var(--md-surface-container);
+}
+.module-card { border-left: 0; }
+.module-card:hover:not(:disabled), .ref-card:hover, .path-node-btn:hover:not(:disabled) {
+  background: var(--md-surface-high);
+}
+.module-card:active:not(:disabled), .ref-card:active { transform: none; box-shadow: none; }
+.user-profile-panel, .path-modal { box-shadow: var(--md-shadow-1); background: var(--md-surface-low); border-radius: 28px; }
+.ref-card-thumb { border: 0; }
+.card-locked { border: 1px solid var(--md-outline-variant); }
+
+/* Answer options, lists and chips */
+.option-btn, .category-btn, .picker-card, .aircraft-chip, .encyclopedia-item, .drag-item {
+  border: 1px solid var(--md-outline-variant);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: none;
+}
+.option-btn:active:not(:disabled), .category-btn:active { transform: none; }
+.option-btn.correct { border: 2px solid var(--md-success); background: var(--md-success-container); }
+.option-btn.incorrect { border: 2px solid var(--md-error); background: var(--md-error-container); }
+.chip { border: 1px solid var(--md-outline-variant); border-radius: 8px; background: transparent; font-weight: 500; }
+
+/* Feedback */
+.feedback-banner, .feedback-banner--ok, .feedback-banner--err { border: 0; box-shadow: none; border-radius: 16px; }
+.feedback-banner-head { font-size: 16px; font-weight: 500; }
+
+/* Text fields */
+.search-input, .code-input, .user-profile-field select {
+  border: 1px solid var(--md-outline);
+  border-radius: 4px;
+  box-shadow: none;
+  background: transparent;
+}
+.search-input:focus, .code-input:focus { outline: 2px solid var(--md-primary); outline-offset: -1px; }
+
+/* Progress */
+.quiz-progress, .path-daily-bar, .progress-bar, .mastery-bar {
+  height: 4px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--md-secondary-container);
+}
+.quiz-progress-fill, .path-daily-fill, .progress-fill, .mastery-bar-fill { background: var(--md-primary); border-radius: 999px; }
+
+/* Imagery */
+.photo-frame, .image-plate.filled, .diagram-viewer, .compare-image-wrap {
+  border: 1px solid var(--md-outline-variant);
+  border-radius: 16px;
+  background: #fff;
+}
+.board-display { background: var(--md-on-surface); color: var(--md-surface); border-radius: 16px; box-shadow: none; }
+
+/* Home path: flatter and tighter */
+.path-hud { padding: 12px 16px; margin-bottom: 12px; }
+.path-hud-value { font-size: 18px; }
+.path-cover { margin: 0 0 12px; padding: 16px; background: transparent; }
+.path-cover-mark { display: none; }
+.path-title { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 4px; }
+.path-continue-wrap { margin-bottom: 12px; }
+.path-continue { animation: none; min-height: 56px; border-radius: 16px; }
+.path-unit { margin-bottom: 20px; }
+.path-unit-banner { background: var(--md-secondary-container); color: var(--md-on-secondary-container); }
+.path-track { padding-top: 0; }
+.path-node { max-width: none; }
+.path-connector { height: 8px; width: 2px; opacity: 1; background: var(--md-outline-variant); }
+.path-node-ring { width: 40px; height: 40px; border: 0; background: var(--md-primary); }
+.path-node--done .path-node-ring { background: var(--md-success); }
+.path-node--locked .path-node-ring { background: var(--md-surface-high); color: var(--md-outline); }
+.path-node-title { font-weight: 500; }
+
+/* Less noise */
+footer.app-footer { display: none; }
+
+/* Navigation bar */
+.bottom-nav { background: var(--md-surface-container); border: 0; padding: 8px; }
+.nav-item { font-size: 12px; font-weight: 500; gap: 4px; padding: 0 4px; background: none; min-width: 64px; }
+.nav-item svg { width: 24px; height: 24px; box-sizing: content-box; padding: 4px 20px; border-radius: 999px; }
+.nav-item.active { color: var(--md-on-surface); background: none; }
+.nav-item.active svg { background: var(--md-secondary-container); color: var(--md-on-secondary-container); }
+
+/* Navigation rail on wide screens: gives the height back to content */
+@media (min-width: 900px) {
+  .bottom-nav { top: 0; right: auto; width: 88px; padding: 72px 0 0; justify-content: center; }
+  .bottom-nav-inner { flex-direction: column; justify-content: flex-start; gap: 12px; }
+  .top-bar { margin-left: 88px; }
+  .app-shell { max-width: calc(var(--max-width) + 88px); padding: 12px 24px 24px 112px; }
+  .quiz-layout .photo-frame--quiz { height: clamp(240px, calc(100dvh - 170px), 520px); }
+  .quiz-feedback-anchor { scroll-margin-bottom: 16px; }
+}
+@media (max-width: 899px) {
+  .app-shell { padding-top: 12px; }
+}
+
+/* The navigation already has Home and Index, so drop the duplicate top links */
+.top-bar-link { display: none; }
+/* Home already shows streak and XP in its summary card */
+body:has(.path-home) .top-bar-game-stats { display: none; }
+.path-continue-hint { display: none; }
+.board-display { padding: 12px; font-size: 1.5rem; margin-bottom: 8px; }
+
+/* Phones: six destinations have to share the width */
+@media (max-width: 599px) {
+  .bottom-nav { padding: 8px 2px; }
+  .bottom-nav-inner { gap: 0; }
+  .nav-item { flex: 1; min-width: 0; padding: 0; }
+  .nav-item svg { padding: 4px 12px; }
+}
