@@ -374,6 +374,7 @@ export function SpotterPage() {
         {round + 1} / {totalRounds}
       </div>
 
+      <div className="quiz-layout">
       <div className="photo-frame photo-frame--quiz">
         {photoFailed ? (
           <div className="photo-fallback" role="alert">
@@ -395,6 +396,7 @@ export function SpotterPage() {
         )}
       </div>
 
+      <div className="quiz-side">
       <div className="option-grid option-grid--quiz">
         {mode === 'easy'
           ? options.map((ac) => {
@@ -448,6 +450,8 @@ export function SpotterPage() {
           </button>
         </div>
       )}
+      </div>
+      </div>
     </div>
   );
 }

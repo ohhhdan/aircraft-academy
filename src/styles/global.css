@@ -1127,6 +1127,29 @@ button {
   }
 }
 
+/* Wide screens: picture on the left, answers and feedback on the right */
+@media (min-width: 900px) {
+  .quiz-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 20px;
+    align-items: start;
+  }
+
+  .quiz-layout .photo-frame--quiz {
+    height: clamp(240px, calc(100dvh - 300px), 480px);
+  }
+
+  .quiz-side .option-grid--quiz {
+    grid-template-columns: 1fr;
+    margin-top: 0;
+  }
+
+  .quiz-side .feedback-banner {
+    margin-top: 14px;
+  }
+}
+
 /* Keep feedback clear of the fixed bottom nav when scrolled into view */
 .quiz-feedback-anchor {
   scroll-margin-bottom: 90px;
