@@ -222,3 +222,13 @@ body:has(.path-home) .top-bar-game-stats { display: none; }
   .nav-item { flex: 1; min-width: 0; padding: 0; }
   .nav-item svg { padding: 4px 12px; }
 }
+
+/* Variant cards on Learn pages */
+.variants { margin-top: 24px; scroll-margin-top: 72px; }
+.variants-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.variants-head h3 { margin: 0; font-size: 22px; }
+.variants-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.variant-card { margin: 0; border-radius: 12px; overflow: hidden; background: var(--md-surface-container); }
+.variant-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #fff; }
+.variant-card figcaption { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; font-size: 14px; }
+.variant-card figcaption span { color: var(--md-on-surface-variant); }
