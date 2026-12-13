@@ -121,9 +121,14 @@
           "destName": "Douglas-DC-3__white.jpg",
           "url": "https://www.norebbo.com/wp-content/uploads/2024/11/DC-3_white.jpg",
           "bytes": 82922
+        },
+        {
+          "destName": "Douglas-DC-3__line-drawing.jpg",
+          "url": "https://www.norebbo.com/wp-content/uploads/2024/11/DC-3_line_drawing.jpg",
+          "bytes": 94623
         }
       ],
-      "at": "2026-10-31T04:30:16.563Z"
+      "at": "2026-12-13T01:43:39.873Z"
     },
     {
       "sheetRow": 8,
@@ -3164,16 +3169,21 @@
       "sheetName": "McDonnell Douglas MD-82 / MD-83 / MD-88",
       "url": "https://www.norebbo.com/mcdonnell-douglas-md-80-blank-illustration-templates/",
       "variants": [
-        "pw-neo"
+        "base"
       ],
       "saved": [
         {
-          "destName": "McDonnell-Douglas-MD-82-MD-83-MD-88__pw-neo-white.jpg",
-          "url": "https://www.norebbo.com/wp-content/uploads/2017/09/A321_NEO_pratt__whitney_white_sm-520x283.jpg",
-          "bytes": 35172
+          "destName": "McDonnell-Douglas-MD-82-MD-83-MD-88__white.jpg",
+          "url": "https://www.norebbo.com/wp-content/uploads/2015/02/MD-80_white.jpg",
+          "bytes": 125758
+        },
+        {
+          "destName": "McDonnell-Douglas-MD-82-MD-83-MD-88__line-drawing.jpg",
+          "url": "https://www.norebbo.com/wp-content/uploads/2015/02/MD-80_line_drawing.jpg",
+          "bytes": 123135
         }
       ],
-      "at": "2026-10-31T04:31:59.661Z"
+      "at": "2026-12-13T01:43:39.873Z"
     },
     {
       "sheetRow": 122,

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-31T04:42:06.584Z",
+  "updatedAt": "2026-12-13T01:43:44.019Z",
   "sourceDir": "images",
   "publicDir": "public/assets/aircraft",
   "photos": [
@@ -3461,6 +3461,18 @@
       "sortIndex": 4
     },
     {
+      "id": "dc3-diagram-01-douglas-dc-3",
+      "aircraftId": "dc3",
+      "role": "diagram",
+      "variant": "Douglas DC-3",
+      "sheetRow": 7,
+      "sourceFile": "Douglas-DC-3__line-drawing.jpg",
+      "publicPath": "/assets/aircraft/dc3/diagram__douglas-dc-3_01.jpg",
+      "attribution": "User provided (Norebbo pack)",
+      "matchedBy": "sheet-stem:Douglas-DC-3→row 7",
+      "sortIndex": 1
+    },
+    {
       "id": "dc3-spot-01-douglas-dc-3",
       "aircraftId": "dc3",
       "role": "spot",
@@ -4457,28 +4469,40 @@
       "sortIndex": 3
     },
     {
-      "id": "md80-diagram-04-mcdonnell-douglas-md-87",
+      "id": "md80-diagram-04-mcdonnell-douglas-md-82-md-83-md-88",
+      "aircraftId": "md80",
+      "role": "diagram",
+      "variant": "McDonnell Douglas MD-82 / MD-83 / MD-88",
+      "sheetRow": 121,
+      "sourceFile": "McDonnell-Douglas-MD-82-MD-83-MD-88__line-drawing.jpg",
+      "publicPath": "/assets/aircraft/md80/diagram__mcdonnell-douglas-md-82-md-83-md-88_04.jpg",
+      "attribution": "User provided (Norebbo pack)",
+      "matchedBy": "sheet-stem:McDonnell-Douglas-MD-82-MD-83-MD-88→row 121",
+      "sortIndex": 4
+    },
+    {
+      "id": "md80-diagram-05-mcdonnell-douglas-md-87",
       "aircraftId": "md80",
       "role": "diagram",
       "variant": "McDonnell Douglas MD-87",
       "sheetRow": 50,
       "sourceFile": "McDonnell-Douglas-MD-87__line-drawing.jpg",
-      "publicPath": "/assets/aircraft/md80/diagram__mcdonnell-douglas-md-87_04.jpg",
+      "publicPath": "/assets/aircraft/md80/diagram__mcdonnell-douglas-md-87_05.jpg",
       "attribution": "User provided (Norebbo pack)",
       "matchedBy": "sheet-stem:McDonnell-Douglas-MD-87→row 50",
-      "sortIndex": 4
+      "sortIndex": 5
     },
     {
-      "id": "md80-diagram-05-mcdonnell-douglas-md-90",
+      "id": "md80-diagram-06-mcdonnell-douglas-md-90",
       "aircraftId": "md80",
       "role": "diagram",
       "variant": "McDonnell Douglas MD-90",
       "sheetRow": 82,
       "sourceFile": "McDonnell-Douglas-MD-90__line-drawing.jpg",
-      "publicPath": "/assets/aircraft/md80/diagram__mcdonnell-douglas-md-90_05.jpg",
+      "publicPath": "/assets/aircraft/md80/diagram__mcdonnell-douglas-md-90_06.jpg",
       "attribution": "User provided (Norebbo pack)",
       "matchedBy": "sheet-stem:McDonnell-Douglas-MD-90→row 82",
-      "sortIndex": 5
+      "sortIndex": 6
     },
     {
       "id": "md80-spot-01-mcdonnell-douglas-dc-9-30",
@@ -4517,28 +4541,40 @@
       "sortIndex": 3
     },
     {
-      "id": "md80-spot-04-mcdonnell-douglas-md-87",
+      "id": "md80-spot-04-mcdonnell-douglas-md-82-md-83-md-88",
+      "aircraftId": "md80",
+      "role": "spot",
+      "variant": "McDonnell Douglas MD-82 / MD-83 / MD-88",
+      "sheetRow": 121,
+      "sourceFile": "McDonnell-Douglas-MD-82-MD-83-MD-88__white.jpg",
+      "publicPath": "/assets/aircraft/md80/spot__mcdonnell-douglas-md-82-md-83-md-88_04.jpg",
+      "attribution": "User provided (Norebbo pack)",
+      "matchedBy": "sheet-stem:McDonnell-Douglas-MD-82-MD-83-MD-88→row 121",
+      "sortIndex": 4
+    },
+    {
+      "id": "md80-spot-05-mcdonnell-douglas-md-87",
       "aircraftId": "md80",
       "role": "spot",
       "variant": "McDonnell Douglas MD-87",
       "sheetRow": 50,
       "sourceFile": "McDonnell-Douglas-MD-87__white.jpg",
-      "publicPath": "/assets/aircraft/md80/spot__mcdonnell-douglas-md-87_04.jpg",
+      "publicPath": "/assets/aircraft/md80/spot__mcdonnell-douglas-md-87_05.jpg",
       "attribution": "User provided (Norebbo pack)",
       "matchedBy": "sheet-stem:McDonnell-Douglas-MD-87→row 50",
-      "sortIndex": 4
+      "sortIndex": 5
     },
     {
-      "id": "md80-spot-05-mcdonnell-douglas-md-90",
+      "id": "md80-spot-06-mcdonnell-douglas-md-90",
       "aircraftId": "md80",
       "role": "spot",
       "variant": "McDonnell Douglas MD-90",
       "sheetRow": 82,
       "sourceFile": "McDonnell-Douglas-MD-90__white.jpg",
-      "publicPath": "/assets/aircraft/md80/spot__mcdonnell-douglas-md-90_05.jpg",
+      "publicPath": "/assets/aircraft/md80/spot__mcdonnell-douglas-md-90_06.jpg",
       "attribution": "User provided (Norebbo pack)",
       "matchedBy": "sheet-stem:McDonnell-Douglas-MD-90→row 82",
-      "sortIndex": 5
+      "sortIndex": 6
     },
     {
       "id": "saab340-diagram-01-saab-340b",
@@ -8369,7 +8405,20 @@
           "sortIndex": 1
         }
       ],
-      "diagram": [],
+      "diagram": [
+        {
+          "id": "dc3-diagram-01-douglas-dc-3",
+          "aircraftId": "dc3",
+          "role": "diagram",
+          "variant": "Douglas DC-3",
+          "sheetRow": 7,
+          "sourceFile": "Douglas-DC-3__line-drawing.jpg",
+          "publicPath": "/assets/aircraft/dc3/diagram__douglas-dc-3_01.jpg",
+          "attribution": "User provided (Norebbo pack)",
+          "matchedBy": "sheet-stem:Douglas-DC-3→row 7",
+          "sortIndex": 1
+        }
+      ],
       "comparison": []
     },
     "dc4": {
@@ -9488,28 +9537,40 @@
           "sortIndex": 3
         },
         {
-          "id": "md80-spot-04-mcdonnell-douglas-md-87",
+          "id": "md80-spot-04-mcdonnell-douglas-md-82-md-83-md-88",
+          "aircraftId": "md80",
+          "role": "spot",
+          "variant": "McDonnell Douglas MD-82 / MD-83 / MD-88",
+          "sheetRow": 121,
+          "sourceFile": "McDonnell-Douglas-MD-82-MD-83-MD-88__white.jpg",
+          "publicPath": "/assets/aircraft/md80/spot__mcdonnell-douglas-md-82-md-83-md-88_04.jpg",
+          "attribution": "User provided (Norebbo pack)",
+          "matchedBy": "sheet-stem:McDonnell-Douglas-MD-82-MD-83-MD-88→row 121",
+          "sortIndex": 4
+        },
+        {
+          "id": "md80-spot-05-mcdonnell-douglas-md-87",
           "aircraftId": "md80",
           "role": "spot",
           "variant": "McDonnell Douglas MD-87",
           "sheetRow": 50,
           "sourceFile": "McDonnell-Douglas-MD-87__white.jpg",
-          "publicPath": "/assets/aircraft/md80/spot__mcdonnell-douglas-md-87_04.jpg",
+          "publicPath": "/assets/aircraft/md80/spot__mcdonnell-douglas-md-87_05.jpg",
           "attribution": "User provided (Norebbo pack)",
           "matchedBy": "sheet-stem:McDonnell-Douglas-MD-87→row 50",
-          "sortIndex": 4
+          "sortIndex": 5
         },
         {
-          "id": "md80-spot-05-mcdonnell-douglas-md-90",
+          "id": "md80-spot-06-mcdonnell-douglas-md-90",
           "aircraftId": "md80",
           "role": "spot",
           "variant": "McDonnell Douglas MD-90",
           "sheetRow": 82,
           "sourceFile": "McDonnell-Douglas-MD-90__white.jpg",
-          "publicPath": "/assets/aircraft/md80/spot__mcdonnell-douglas-md-90_05.jpg",
+          "publicPath": "/assets/aircraft/md80/spot__mcdonnell-douglas-md-90_06.jpg",
           "attribution": "User provided (Norebbo pack)",
           "matchedBy": "sheet-stem:McDonnell-Douglas-MD-90→row 82",
-          "sortIndex": 5
+          "sortIndex": 6
         }
       ],
       "diagram": [
@@ -9550,28 +9611,40 @@
           "sortIndex": 3
         },
         {
-          "id": "md80-diagram-04-mcdonnell-douglas-md-87",
+          "id": "md80-diagram-04-mcdonnell-douglas-md-82-md-83-md-88",
+          "aircraftId": "md80",
+          "role": "diagram",
+          "variant": "McDonnell Douglas MD-82 / MD-83 / MD-88",
+          "sheetRow": 121,
+          "sourceFile": "McDonnell-Douglas-MD-82-MD-83-MD-88__line-drawing.jpg",
+          "publicPath": "/assets/aircraft/md80/diagram__mcdonnell-douglas-md-82-md-83-md-88_04.jpg",
+          "attribution": "User provided (Norebbo pack)",
+          "matchedBy": "sheet-stem:McDonnell-Douglas-MD-82-MD-83-MD-88→row 121",
+          "sortIndex": 4
+        },
+        {
+          "id": "md80-diagram-05-mcdonnell-douglas-md-87",
           "aircraftId": "md80",
           "role": "diagram",
           "variant": "McDonnell Douglas MD-87",
           "sheetRow": 50,
           "sourceFile": "McDonnell-Douglas-MD-87__line-drawing.jpg",
-          "publicPath": "/assets/aircraft/md80/diagram__mcdonnell-douglas-md-87_04.jpg",
+          "publicPath": "/assets/aircraft/md80/diagram__mcdonnell-douglas-md-87_05.jpg",
           "attribution": "User provided (Norebbo pack)",
           "matchedBy": "sheet-stem:McDonnell-Douglas-MD-87→row 50",
-          "sortIndex": 4
+          "sortIndex": 5
         },
         {
-          "id": "md80-diagram-05-mcdonnell-douglas-md-90",
+          "id": "md80-diagram-06-mcdonnell-douglas-md-90",
           "aircraftId": "md80",
           "role": "diagram",
           "variant": "McDonnell Douglas MD-90",
           "sheetRow": 82,
           "sourceFile": "McDonnell-Douglas-MD-90__line-drawing.jpg",
-          "publicPath": "/assets/aircraft/md80/diagram__mcdonnell-douglas-md-90_05.jpg",
+          "publicPath": "/assets/aircraft/md80/diagram__mcdonnell-douglas-md-90_06.jpg",
           "attribution": "User provided (Norebbo pack)",
           "matchedBy": "sheet-stem:McDonnell-Douglas-MD-90→row 82",
-          "sortIndex": 5
+          "sortIndex": 6
         }
       ],
       "comparison": []
@@ -9760,8 +9833,8 @@
     }
   ],
   "stats": {
-    "sourceFiles": 392,
-    "matched": 389,
+    "sourceFiles": 395,
+    "matched": 392,
     "unmatched": 3,
     "aircraftCovered": 56
   }
