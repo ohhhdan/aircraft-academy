@@ -1,0 +1,393 @@
+[
+  {
+    "id": "a320",
+    "title": "Airbus A320 family",
+    "aircraftIds": [
+      "a320",
+      "a321"
+    ],
+    "variants": [
+      {
+        "name": "A318",
+        "image": "/assets/variants/a318.jpg",
+        "tell": "Shortest of the family, with a tail that looks oversized for the stubby body."
+      },
+      {
+        "name": "A319",
+        "image": "/assets/variants/a319.jpg",
+        "tell": "Short fuselage, usually with one overwing exit on each side."
+      },
+      {
+        "name": "A320",
+        "image": "/assets/variants/a320.jpg",
+        "tell": "Mid-length, with two overwing exits on each side."
+      },
+      {
+        "name": "A320neo",
+        "image": "/assets/variants/a320neo.jpg",
+        "tell": "A320 length with much fatter engines."
+      },
+      {
+        "name": "A321",
+        "image": "/assets/variants/a321.jpg",
+        "tell": "Long body with four large doors per side and no overwing exits."
+      },
+      {
+        "name": "A321neo",
+        "image": "/assets/variants/a321neo.jpg",
+        "tell": "Long A321 body with much fatter engines."
+      }
+    ]
+  },
+  {
+    "id": "b737",
+    "title": "Boeing 737 family",
+    "aircraftIds": [
+      "b737"
+    ],
+    "variants": [
+      {
+        "name": "737-200",
+        "image": "/assets/variants/737-200.jpg",
+        "tell": "Long, thin, cigar-shaped engines tucked under the wing."
+      },
+      {
+        "name": "737-700",
+        "image": "/assets/variants/737-700.jpg",
+        "tell": "Short Next Generation model with one overwing exit per side."
+      },
+      {
+        "name": "737-800",
+        "image": "/assets/variants/737-800.jpg",
+        "tell": "Mid-length with two overwing exits per side and smooth engine nozzles."
+      },
+      {
+        "name": "737-900ER",
+        "image": "/assets/variants/737-900er.jpg",
+        "tell": "Long body with an extra small exit door behind the wing and smooth nozzles."
+      },
+      {
+        "name": "737 MAX 8",
+        "image": "/assets/variants/737-max-8.jpg",
+        "tell": "737-800 length with bigger engines, sawtooth nozzle edges and split winglets."
+      },
+      {
+        "name": "737 MAX 9",
+        "image": "/assets/variants/737-max-9.jpg",
+        "tell": "Longer than the MAX 8, with an extra exit door behind the wing."
+      },
+      {
+        "name": "737 MAX 10",
+        "image": "/assets/variants/737-max-10.jpg",
+        "tell": "The longest 737, with sawtooth engine nozzles."
+      }
+    ]
+  },
+  {
+    "id": "b747",
+    "title": "Boeing 747 family",
+    "aircraftIds": [
+      "b747"
+    ],
+    "variants": [
+      {
+        "name": "747SP",
+        "image": "/assets/variants/747sp.jpg",
+        "tell": "Very short body with a tall tail."
+      },
+      {
+        "name": "747-100",
+        "image": "/assets/variants/747-100.jpg",
+        "tell": "Short upper-deck hump and no winglets."
+      },
+      {
+        "name": "747-400",
+        "image": "/assets/variants/747-400.jpg",
+        "tell": "Long upper deck and upright winglets."
+      },
+      {
+        "name": "747-8i",
+        "image": "/assets/variants/747-8i.jpg",
+        "tell": "Longest passenger 747: long upper deck, sawtooth nozzles, no upright winglets."
+      },
+      {
+        "name": "747-8F",
+        "image": "/assets/variants/747-8f.jpg",
+        "tell": "Freighter with a short hump, no rows of cabin windows and sawtooth nozzles."
+      }
+    ]
+  },
+  {
+    "id": "b757",
+    "title": "Boeing 757 family",
+    "aircraftIds": [
+      "b757"
+    ],
+    "variants": [
+      {
+        "name": "757-200",
+        "image": "/assets/variants/757-200.jpg",
+        "tell": "Long, slim body on tall landing gear."
+      },
+      {
+        "name": "757-300",
+        "image": "/assets/variants/757-300.jpg",
+        "tell": "Stretched even longer, so it looks pencil-thin."
+      }
+    ]
+  },
+  {
+    "id": "b767",
+    "title": "Boeing 767 family",
+    "aircraftIds": [
+      "b767"
+    ],
+    "variants": [
+      {
+        "name": "767-200",
+        "image": "/assets/variants/767-200.jpg",
+        "tell": "Shortest and stubbiest 767."
+      },
+      {
+        "name": "767-300",
+        "image": "/assets/variants/767-300.jpg",
+        "tell": "Mid-length 767, noticeably longer than the -200."
+      },
+      {
+        "name": "767-400ER",
+        "image": "/assets/variants/767-400er.jpg",
+        "tell": "Longest 767, with swept-back pointed wingtips and taller gear."
+      }
+    ]
+  },
+  {
+    "id": "b777",
+    "title": "Boeing 777 family",
+    "aircraftIds": [
+      "b777"
+    ],
+    "variants": [
+      {
+        "name": "777-200",
+        "image": "/assets/variants/777-200.jpg",
+        "tell": "Shorter 777 with six-wheel main gear."
+      },
+      {
+        "name": "777-300",
+        "image": "/assets/variants/777-300.jpg",
+        "tell": "Much longer body than the -200."
+      },
+      {
+        "name": "777-9",
+        "image": "/assets/variants/777-9.jpg",
+        "tell": "Very long, with huge engines that have sawtooth edges and folding wingtips."
+      }
+    ]
+  },
+  {
+    "id": "b787",
+    "title": "Boeing 787 Dreamliner",
+    "aircraftIds": [
+      "b787"
+    ],
+    "variants": [
+      {
+        "name": "787-8",
+        "image": "/assets/variants/787-8.jpg",
+        "tell": "Shortest Dreamliner; the tail looks large for the body."
+      },
+      {
+        "name": "787-9",
+        "image": "/assets/variants/787-9.jpg",
+        "tell": "Longer Dreamliner, so the body looks slimmer than the -8."
+      }
+    ]
+  },
+  {
+    "id": "a330",
+    "title": "Airbus A330 family",
+    "aircraftIds": [
+      "a330"
+    ],
+    "variants": [
+      {
+        "name": "A330-200",
+        "image": "/assets/variants/a330-200.jpg",
+        "tell": "Shorter body with a taller tail."
+      },
+      {
+        "name": "A330-300",
+        "image": "/assets/variants/a330-300.jpg",
+        "tell": "Longer body than the -200."
+      },
+      {
+        "name": "A330-800neo",
+        "image": "/assets/variants/a330-800neo.jpg",
+        "tell": "Short body with very large engines and curved wingtips."
+      }
+    ]
+  },
+  {
+    "id": "a340",
+    "title": "Airbus A340 family",
+    "aircraftIds": [
+      "a340"
+    ],
+    "variants": [
+      {
+        "name": "A340-200",
+        "image": "/assets/variants/a340-200.jpg",
+        "tell": "Shortest A340, with four small engines."
+      },
+      {
+        "name": "A340-300",
+        "image": "/assets/variants/a340-300.jpg",
+        "tell": "Longer than the -200, with the same small engines."
+      },
+      {
+        "name": "A340-600",
+        "image": "/assets/variants/a340-600.jpg",
+        "tell": "Extremely long body with four much larger engines."
+      }
+    ]
+  },
+  {
+    "id": "a350",
+    "title": "Airbus A350 family",
+    "aircraftIds": [
+      "a350"
+    ],
+    "variants": [
+      {
+        "name": "A350-900",
+        "image": "/assets/variants/a350-900.jpg",
+        "tell": "Four-wheel main gear on each side."
+      },
+      {
+        "name": "A350-1000",
+        "image": "/assets/variants/a350-1000.jpg",
+        "tell": "Longer body with six-wheel main gear on each side."
+      }
+    ]
+  },
+  {
+    "id": "a220",
+    "title": "Airbus A220 family",
+    "aircraftIds": [
+      "a220"
+    ],
+    "variants": [
+      {
+        "name": "A220-100",
+        "image": "/assets/variants/a220-100.jpg",
+        "tell": "Short body with big engines."
+      },
+      {
+        "name": "A220-300",
+        "image": "/assets/variants/a220-300.jpg",
+        "tell": "Visibly longer than the -100."
+      }
+    ]
+  },
+  {
+    "id": "e190",
+    "title": "Embraer E-Jets",
+    "aircraftIds": [
+      "e190"
+    ],
+    "variants": [
+      {
+        "name": "E190",
+        "image": "/assets/variants/e190.jpg",
+        "tell": "First-generation E-Jet with slimmer engines."
+      },
+      {
+        "name": "E195",
+        "image": "/assets/variants/e195.jpg",
+        "tell": "First-generation engines on a longer body."
+      },
+      {
+        "name": "E190-E2",
+        "image": "/assets/variants/e190-e2.jpg",
+        "tell": "Much larger engines on the shorter body."
+      },
+      {
+        "name": "E195-E2",
+        "image": "/assets/variants/e195-e2.jpg",
+        "tell": "Much larger engines on a long body."
+      }
+    ]
+  },
+  {
+    "id": "crj",
+    "title": "Bombardier CRJ family",
+    "aircraftIds": [
+      "crj"
+    ],
+    "variants": [
+      {
+        "name": "CRJ200",
+        "image": "/assets/variants/crj200.jpg",
+        "tell": "Shortest CRJ, with a stubby nose-to-wing section."
+      },
+      {
+        "name": "CRJ700",
+        "image": "/assets/variants/crj700.jpg",
+        "tell": "Longer than the CRJ200."
+      },
+      {
+        "name": "CRJ900",
+        "image": "/assets/variants/crj900.jpg",
+        "tell": "Longer than the CRJ700."
+      },
+      {
+        "name": "CRJ1000",
+        "image": "/assets/variants/crj1000.jpg",
+        "tell": "The longest and slimmest-looking CRJ."
+      }
+    ]
+  },
+  {
+    "id": "erj145",
+    "title": "Embraer ERJ family",
+    "aircraftIds": [
+      "erj145"
+    ],
+    "variants": [
+      {
+        "name": "ERJ-135",
+        "image": "/assets/variants/erj-135.jpg",
+        "tell": "Shortest of the family."
+      },
+      {
+        "name": "ERJ-140",
+        "image": "/assets/variants/erj-140.jpg",
+        "tell": "Slightly longer than the ERJ-135."
+      },
+      {
+        "name": "ERJ-145",
+        "image": "/assets/variants/erj-145.jpg",
+        "tell": "Longest of the family."
+      }
+    ]
+  },
+  {
+    "id": "b727",
+    "title": "Boeing 727 family",
+    "aircraftIds": [
+      "b727"
+    ],
+    "variants": [
+      {
+        "name": "727-100",
+        "image": "/assets/variants/727-100.jpg",
+        "tell": "Shorter trijet."
+      },
+      {
+        "name": "727-200",
+        "image": "/assets/variants/727-200.jpg",
+        "tell": "Stretched trijet with a longer body."
+      }
+    ]
+  }
+]

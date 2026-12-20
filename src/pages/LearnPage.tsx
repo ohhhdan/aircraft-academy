@@ -7,6 +7,8 @@ import { ImagePlate } from '../components/ImagePlate';
 import { PlateCarousel } from '../components/PlateCarousel';
 import { AircraftFacts } from '../components/AircraftFacts';
 import { LessonComplete } from '../components/LessonComplete';
+import { VariantList } from '../components/VariantList';
+import { getVariantGroup } from '../utils/variants';
 import { XpPop } from '../components/XpPop';
 import {
   QuizFeedback,
@@ -251,6 +253,16 @@ export function LearnPage() {
             &ldquo;{selectedAircraft.nickname}&rdquo;
           </p>
         )}
+        {getVariantGroup(selectedAircraft.id) && (
+          <button
+            type="button"
+            className="btn btn-secondary"
+            style={{ marginBottom: 12 }}
+            onClick={() => document.getElementById('variants')?.scrollIntoView({ behavior: 'smooth' })}
+          >
+            See {getVariantGroup(selectedAircraft.id)!.variants.length} variants ↓
+          </button>
+        )}
         <AircraftFacts aircraft={selectedAircraft} />
         {quickId && (
           <div className="tell-callout" style={{ marginTop: 14 }}>
@@ -293,6 +305,7 @@ export function LearnPage() {
             </button>
           </div>
         </div>
+        <VariantList aircraftId={selectedAircraft.id} />
       </div>
     );
   }
