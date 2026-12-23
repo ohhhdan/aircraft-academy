@@ -41,42 +41,6 @@
       "sortIndex": 1
     },
     {
-      "id": "a220-spot-02-bombardier-cs300-airbus-a220-300",
-      "aircraftId": "a220",
-      "role": "spot",
-      "variant": "Bombardier CS300 (Airbus A220-300)",
-      "sheetRow": 106,
-      "sourceFile": "Bombardier-CS300-Airbus-A220-300__ge-white.jpg",
-      "publicPath": "/assets/aircraft/a220/spot__bombardier-cs300-airbus-a220-300_02.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Bombardier-CS300-Airbus-A220-300→row 106",
-      "sortIndex": 2
-    },
-    {
-      "id": "a220-spot-03-bombardier-cs300-airbus-a220-300",
-      "aircraftId": "a220",
-      "role": "spot",
-      "variant": "Bombardier CS300 (Airbus A220-300)",
-      "sheetRow": 106,
-      "sourceFile": "Bombardier-CS300-Airbus-A220-300__pw-leap-neo-white.jpg",
-      "publicPath": "/assets/aircraft/a220/spot__bombardier-cs300-airbus-a220-300_03.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Bombardier-CS300-Airbus-A220-300→row 106",
-      "sortIndex": 3
-    },
-    {
-      "id": "a220-spot-04-bombardier-cs300-airbus-a220-300",
-      "aircraftId": "a220",
-      "role": "spot",
-      "variant": "Bombardier CS300 (Airbus A220-300)",
-      "sheetRow": 106,
-      "sourceFile": "Bombardier-CS300-Airbus-A220-300__pw-white.jpg",
-      "publicPath": "/assets/aircraft/a220/spot__bombardier-cs300-airbus-a220-300_04.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Bombardier-CS300-Airbus-A220-300→row 106",
-      "sortIndex": 4
-    },
-    {
       "id": "a220-spot-05-bombardier-cs300-airbus-a220-300",
       "aircraftId": "a220",
       "role": "spot",
@@ -303,18 +267,6 @@
       "attribution": "User provided (Norebbo pack)",
       "matchedBy": "sheet-stem:Airbus-A320→row 23",
       "sortIndex": 12
-    },
-    {
-      "id": "a320-spot-01-airbus-a318-with-pratt-whitney-and-cfm56-engines",
-      "aircraftId": "a320",
-      "role": "spot",
-      "variant": "Airbus A318 with Pratt & Whitney and CFM56 engines",
-      "sheetRow": 83,
-      "sourceFile": "Airbus-A318-with-Pratt-Whitney-and-CFM56-engines__pw-white.jpg",
-      "publicPath": "/assets/aircraft/a320/spot__airbus-a318-with-pratt-whitney-and-cfm56-engines_01.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Airbus-A318-with-Pratt-Whitney-and-CFM56-engines→row 83",
-      "sortIndex": 1
     },
     {
       "id": "a320-spot-02-airbus-a318-with-pratt-whitney-and-cfm56-engines",
@@ -833,30 +785,6 @@
       "sortIndex": 2
     },
     {
-      "id": "a330-spot-03-airbus-a330-200-with-pratt-whitney-engines",
-      "aircraftId": "a330",
-      "role": "spot",
-      "variant": "Airbus A330-200 with Pratt & Whitney engines",
-      "sheetRow": 104,
-      "sourceFile": "Airbus-A330-200-with-Pratt-Whitney-engines__white.jpg",
-      "publicPath": "/assets/aircraft/a330/spot__airbus-a330-200-with-pratt-whitney-engines_03.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Airbus-A330-200-with-Pratt-Whitney-engines→row 104",
-      "sortIndex": 3
-    },
-    {
-      "id": "a330-spot-04-airbus-a330-200-with-rolls-royce-engines",
-      "aircraftId": "a330",
-      "role": "spot",
-      "variant": "Airbus A330-200 with Rolls Royce engines",
-      "sheetRow": 131,
-      "sourceFile": "Airbus-A330-200-with-Rolls-Royce-engines__pw-white.jpg",
-      "publicPath": "/assets/aircraft/a330/spot__airbus-a330-200-with-rolls-royce-engines_04.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Airbus-A330-200-with-Rolls-Royce-engines→row 131",
-      "sortIndex": 4
-    },
-    {
       "id": "a330-spot-05-airbus-a330-200-with-rolls-royce-engines",
       "aircraftId": "a330",
       "role": "spot",
@@ -867,18 +795,6 @@
       "attribution": "User provided (Norebbo pack)",
       "matchedBy": "sheet-stem:Airbus-A330-200-with-Rolls-Royce-engines→row 131",
       "sortIndex": 5
-    },
-    {
-      "id": "a330-spot-06-airbus-a330-200-with-rolls-royce-engines",
-      "aircraftId": "a330",
-      "role": "spot",
-      "variant": "Airbus A330-200 with Rolls Royce engines",
-      "sheetRow": 131,
-      "sourceFile": "Airbus-A330-200-with-Rolls-Royce-engines__white.jpg",
-      "publicPath": "/assets/aircraft/a330/spot__airbus-a330-200-with-rolls-royce-engines_06.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Airbus-A330-200-with-Rolls-Royce-engines→row 131",
-      "sortIndex": 6
     },
     {
       "id": "a330-spot-07-airbus-a330-200f-with-pratt-whitney-and-rolls-royce-engines",
@@ -941,30 +857,6 @@
       "sortIndex": 11
     },
     {
-      "id": "a330-spot-12-airbus-a330-300-with-all-three-engine-options",
-      "aircraftId": "a330",
-      "role": "spot",
-      "variant": "Airbus A330-300 with all three engine options",
-      "sheetRow": 103,
-      "sourceFile": "Airbus-A330-300-with-all-three-engine-options__white.jpg",
-      "publicPath": "/assets/aircraft/a330/spot__airbus-a330-300-with-all-three-engine-options_12.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Airbus-A330-300-with-all-three-engine-options→row 103",
-      "sortIndex": 12
-    },
-    {
-      "id": "a330-spot-13-airbus-a330-300-with-all-three-engine-options",
-      "aircraftId": "a330",
-      "role": "spot",
-      "variant": "Airbus A330-300 with all three engine options",
-      "sheetRow": 103,
-      "sourceFile": "Airbus-A330-300-with-all-three-engine-options__winglets-white.jpg",
-      "publicPath": "/assets/aircraft/a330/spot__airbus-a330-300-with-all-three-engine-options_13.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Airbus-A330-300-with-all-three-engine-options→row 103",
-      "sortIndex": 13
-    },
-    {
       "id": "a330-spot-14-airbus-a330-800-neo",
       "aircraftId": "a330",
       "role": "spot",
@@ -975,18 +867,6 @@
       "attribution": "User provided (Norebbo pack)",
       "matchedBy": "sheet-stem:Airbus-A330-800-NEO→row 73",
       "sortIndex": 14
-    },
-    {
-      "id": "a330-spot-15-airbus-a330-900-neo",
-      "aircraftId": "a330",
-      "role": "spot",
-      "variant": "Airbus A330-900 NEO",
-      "sheetRow": 74,
-      "sourceFile": "Airbus-A330-900-NEO__white.jpg",
-      "publicPath": "/assets/aircraft/a330/spot__airbus-a330-900-neo_15.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Airbus-A330-900-NEO→row 74",
-      "sortIndex": 15
     },
     {
       "id": "a340-diagram-01-airbus-a340-200",
@@ -1049,30 +929,6 @@
       "sortIndex": 1
     },
     {
-      "id": "a340-spot-02-airbus-a340-300-and-a340-300x",
-      "aircraftId": "a340",
-      "role": "spot",
-      "variant": "Airbus A340-300 and A340-300X",
-      "sheetRow": 101,
-      "sourceFile": "Airbus-A340-300-and-A340-300X__ge-white.jpg",
-      "publicPath": "/assets/aircraft/a340/spot__airbus-a340-300-and-a340-300x_02.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Airbus-A340-300-and-A340-300X→row 101",
-      "sortIndex": 2
-    },
-    {
-      "id": "a340-spot-03-airbus-a340-300-and-a340-300x",
-      "aircraftId": "a340",
-      "role": "spot",
-      "variant": "Airbus A340-300 and A340-300X",
-      "sheetRow": 101,
-      "sourceFile": "Airbus-A340-300-and-A340-300X__no-winglets-white.jpg",
-      "publicPath": "/assets/aircraft/a340/spot__airbus-a340-300-and-a340-300x_03.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Airbus-A340-300-and-A340-300X→row 101",
-      "sortIndex": 3
-    },
-    {
       "id": "a340-spot-04-airbus-a340-300-and-a340-300x",
       "aircraftId": "a340",
       "role": "spot",
@@ -1083,18 +939,6 @@
       "attribution": "User provided (Norebbo pack)",
       "matchedBy": "sheet-stem:Airbus-A340-300-and-A340-300X→row 101",
       "sortIndex": 4
-    },
-    {
-      "id": "a340-spot-05-airbus-a340-500",
-      "aircraftId": "a340",
-      "role": "spot",
-      "variant": "Airbus A340-500",
-      "sheetRow": 96,
-      "sourceFile": "Airbus-A340-500__white.jpg",
-      "publicPath": "/assets/aircraft/a340/spot__airbus-a340-500_05.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Airbus-A340-500→row 96",
-      "sortIndex": 5
     },
     {
       "id": "a340-spot-06-airbus-a340-600",
@@ -1757,30 +1601,6 @@
       "sortIndex": 4
     },
     {
-      "id": "b737-spot-05-boeing-737-300",
-      "aircraftId": "b737",
-      "role": "spot",
-      "variant": "Boeing 737-300",
-      "sheetRow": 66,
-      "sourceFile": "Boeing-737-300__white.jpg",
-      "publicPath": "/assets/aircraft/b737/spot__boeing-737-300_05.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Boeing-737-300→row 66",
-      "sortIndex": 5
-    },
-    {
-      "id": "b737-spot-06-boeing-737-300",
-      "aircraftId": "b737",
-      "role": "spot",
-      "variant": "Boeing 737-300",
-      "sheetRow": 66,
-      "sourceFile": "Boeing-737-300__winglets-white.jpg",
-      "publicPath": "/assets/aircraft/b737/spot__boeing-737-300_06.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Boeing-737-300→row 66",
-      "sortIndex": 6
-    },
-    {
       "id": "b737-spot-07-boeing-737-400-and-737-400sf-combi",
       "aircraftId": "b737",
       "role": "spot",
@@ -1935,18 +1755,6 @@
       "attribution": "User provided (Norebbo pack)",
       "matchedBy": "sheet-stem:Boeing-737-800→row 24",
       "sortIndex": 19
-    },
-    {
-      "id": "b737-spot-20-boeing-737-800",
-      "aircraftId": "b737",
-      "role": "spot",
-      "variant": "Boeing 737-800",
-      "sheetRow": 24,
-      "sourceFile": "Boeing-737-800__white.jpg",
-      "publicPath": "/assets/aircraft/b737/spot__boeing-737-800_20.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Boeing-737-800→row 24",
-      "sortIndex": 20
     },
     {
       "id": "b737-spot-21-boeing-737-800",
@@ -2297,18 +2105,6 @@
       "sortIndex": 6
     },
     {
-      "id": "b747-spot-07-boeing-747-300",
-      "aircraftId": "b747",
-      "role": "spot",
-      "variant": "Boeing 747-300",
-      "sheetRow": 44,
-      "sourceFile": "Boeing-747-300__neo-white.jpg",
-      "publicPath": "/assets/aircraft/b747/spot__boeing-747-300_07.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Boeing-747-300→row 44",
-      "sortIndex": 7
-    },
-    {
       "id": "b747-spot-08-boeing-747-300",
       "aircraftId": "b747",
       "role": "spot",
@@ -2331,18 +2127,6 @@
       "attribution": "User provided (Norebbo pack)",
       "matchedBy": "sheet-stem:Boeing-747-300→row 44",
       "sortIndex": 9
-    },
-    {
-      "id": "b747-spot-10-boeing-747-300",
-      "aircraftId": "b747",
-      "role": "spot",
-      "variant": "Boeing 747-300",
-      "sheetRow": 44,
-      "sourceFile": "Boeing-747-300__white.jpg",
-      "publicPath": "/assets/aircraft/b747/spot__boeing-747-300_10.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Boeing-747-300→row 44",
-      "sortIndex": 10
     },
     {
       "id": "b747-spot-11-boeing-747-400-with-general-electric-engines",
@@ -2573,54 +2357,6 @@
       "sortIndex": 5
     },
     {
-      "id": "b757-spot-06-boeing-757-300",
-      "aircraftId": "b757",
-      "role": "spot",
-      "variant": "Boeing 757-300",
-      "sheetRow": 94,
-      "sourceFile": "Boeing-757-300__pw-leap-neo-white.jpg",
-      "publicPath": "/assets/aircraft/b757/spot__boeing-757-300_06.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Boeing-757-300→row 94",
-      "sortIndex": 6
-    },
-    {
-      "id": "b757-spot-07-boeing-757-300",
-      "aircraftId": "b757",
-      "role": "spot",
-      "variant": "Boeing 757-300",
-      "sheetRow": 94,
-      "sourceFile": "Boeing-757-300__pw-white.jpg",
-      "publicPath": "/assets/aircraft/b757/spot__boeing-757-300_07.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Boeing-757-300→row 94",
-      "sortIndex": 7
-    },
-    {
-      "id": "b757-spot-08-boeing-757-300",
-      "aircraftId": "b757",
-      "role": "spot",
-      "variant": "Boeing 757-300",
-      "sheetRow": 94,
-      "sourceFile": "Boeing-757-300__rr-white.jpg",
-      "publicPath": "/assets/aircraft/b757/spot__boeing-757-300_08.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Boeing-757-300→row 94",
-      "sortIndex": 8
-    },
-    {
-      "id": "b757-spot-09-boeing-757-300",
-      "aircraftId": "b757",
-      "role": "spot",
-      "variant": "Boeing 757-300",
-      "sheetRow": 94,
-      "sourceFile": "Boeing-757-300__white.jpg",
-      "publicPath": "/assets/aircraft/b757/spot__boeing-757-300_09.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Boeing-757-300→row 94",
-      "sortIndex": 9
-    },
-    {
       "id": "b757-spot-10-boeing-757-300",
       "aircraftId": "b757",
       "role": "spot",
@@ -2703,18 +2439,6 @@
       "attribution": "User provided (Norebbo pack)",
       "matchedBy": "sheet-stem:Boeing-767-300-including-freighter-versions→row 125",
       "sortIndex": 2
-    },
-    {
-      "id": "b767-spot-03-boeing-767-300-including-freighter-versions",
-      "aircraftId": "b767",
-      "role": "spot",
-      "variant": "Boeing 767-300 (including freighter versions)",
-      "sheetRow": 125,
-      "sourceFile": "Boeing-767-300-including-freighter-versions__white.jpg",
-      "publicPath": "/assets/aircraft/b767/spot__boeing-767-300-including-freighter-versions_03.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Boeing-767-300-including-freighter-versions→row 125",
-      "sortIndex": 3
     },
     {
       "id": "b767-spot-04-boeing-767-300-including-freighter-versions",
@@ -2825,18 +2549,6 @@
       "sortIndex": 1
     },
     {
-      "id": "b777-spot-02-boeing-777-300",
-      "aircraftId": "b777",
-      "role": "spot",
-      "variant": "Boeing 777-300",
-      "sheetRow": 130,
-      "sourceFile": "Boeing-777-300__pw-white.jpg",
-      "publicPath": "/assets/aircraft/b777/spot__boeing-777-300_02.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Boeing-777-300→row 130",
-      "sortIndex": 2
-    },
-    {
       "id": "b777-spot-03-boeing-777-300",
       "aircraftId": "b777",
       "role": "spot",
@@ -2933,18 +2645,6 @@
       "sortIndex": 3
     },
     {
-      "id": "b787-spot-01-boeing-787-10",
-      "aircraftId": "b787",
-      "role": "spot",
-      "variant": "Boeing 787-10",
-      "sheetRow": 90,
-      "sourceFile": "Boeing-787-10__white.jpg",
-      "publicPath": "/assets/aircraft/b787/spot__boeing-787-10_01.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Boeing-787-10→row 90",
-      "sortIndex": 1
-    },
-    {
       "id": "b787-spot-02-boeing-787-8",
       "aircraftId": "b787",
       "role": "spot",
@@ -3039,18 +2739,6 @@
       "attribution": "User provided (Norebbo pack)",
       "matchedBy": "sheet-stem:Boeing-C-17-Globemaster-III→row 13",
       "sortIndex": 1
-    },
-    {
-      "id": "c17-spot-02-boeing-c-17-globemaster-iii",
-      "aircraftId": "c17",
-      "role": "spot",
-      "variant": "Boeing C-17 Globemaster III",
-      "sheetRow": 13,
-      "sourceFile": "Boeing-C-17-Globemaster-III__winglets-white.jpg",
-      "publicPath": "/assets/aircraft/c17/spot__boeing-c-17-globemaster-iii_02.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Boeing-C-17-Globemaster-III→row 13",
-      "sortIndex": 2
     },
     {
       "id": "c208-diagram-01-cessna-208-grand-caravan",
@@ -3353,30 +3041,6 @@
       "sortIndex": 1
     },
     {
-      "id": "dash8-spot-02-de-havilland-dhc-8-200-dash-8",
-      "aircraftId": "dash8",
-      "role": "spot",
-      "variant": "De Havilland DHC-8-200 (Dash 8)",
-      "sheetRow": 84,
-      "sourceFile": "De-Havilland-DHC-8-200-Dash-8__white.jpg",
-      "publicPath": "/assets/aircraft/dash8/spot__de-havilland-dhc-8-200-dash-8_02.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:De-Havilland-DHC-8-200-Dash-8→row 84",
-      "sortIndex": 2
-    },
-    {
-      "id": "dash8-spot-03-de-havilland-dhc-8-300",
-      "aircraftId": "dash8",
-      "role": "spot",
-      "variant": "De Havilland DHC-8-300",
-      "sheetRow": 76,
-      "sourceFile": "De-Havilland-DHC-8-300__pw-white.jpg",
-      "publicPath": "/assets/aircraft/dash8/spot__de-havilland-dhc-8-300_03.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:De-Havilland-DHC-8-300→row 76",
-      "sortIndex": 3
-    },
-    {
       "id": "dash8-spot-04-de-havilland-dhc-8-300",
       "aircraftId": "dash8",
       "role": "spot",
@@ -3425,18 +3089,6 @@
       "sortIndex": 1
     },
     {
-      "id": "dc10-spot-02-mcdonnell-douglas-dc-10-30",
-      "aircraftId": "dc10",
-      "role": "spot",
-      "variant": "McDonnell Douglas DC-10-30",
-      "sheetRow": 137,
-      "sourceFile": "McDonnell-Douglas-DC-10-30__pw-white.jpg",
-      "publicPath": "/assets/aircraft/dc10/spot__mcdonnell-douglas-dc-10-30_02.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:McDonnell-Douglas-DC-10-30→row 137",
-      "sortIndex": 2
-    },
-    {
       "id": "dc10-spot-03-mcdonnell-douglas-dc-10-30",
       "aircraftId": "dc10",
       "role": "spot",
@@ -3447,18 +3099,6 @@
       "attribution": "User provided (Norebbo pack)",
       "matchedBy": "sheet-stem:McDonnell-Douglas-DC-10-30→row 137",
       "sortIndex": 3
-    },
-    {
-      "id": "dc10-spot-04-mcdonnell-douglas-dc-10-30",
-      "aircraftId": "dc10",
-      "role": "spot",
-      "variant": "McDonnell Douglas DC-10-30",
-      "sheetRow": 137,
-      "sourceFile": "McDonnell-Douglas-DC-10-30__winglets-white.jpg",
-      "publicPath": "/assets/aircraft/dc10/spot__mcdonnell-douglas-dc-10-30_04.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:McDonnell-Douglas-DC-10-30→row 137",
-      "sortIndex": 4
     },
     {
       "id": "dc3-spot-01-douglas-dc-3",
@@ -4337,30 +3977,6 @@
       "sortIndex": 1
     },
     {
-      "id": "mc21-spot-01-irkut-mc-21-300",
-      "aircraftId": "mc21",
-      "role": "spot",
-      "variant": "Irkut MC-21-300",
-      "sheetRow": 29,
-      "sourceFile": "Irkut-MC-21-300__ge-white.jpg",
-      "publicPath": "/assets/aircraft/mc21/spot__irkut-mc-21-300_01.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Irkut-MC-21-300→row 29",
-      "sortIndex": 1
-    },
-    {
-      "id": "mc21-spot-02-irkut-mc-21-300",
-      "aircraftId": "mc21",
-      "role": "spot",
-      "variant": "Irkut MC-21-300",
-      "sheetRow": 29,
-      "sourceFile": "Irkut-MC-21-300__pw-leap-neo-white.jpg",
-      "publicPath": "/assets/aircraft/mc21/spot__irkut-mc-21-300_02.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:Irkut-MC-21-300→row 29",
-      "sortIndex": 2
-    },
-    {
       "id": "mc21-spot-03-irkut-mc-21-300",
       "aircraftId": "mc21",
       "role": "spot",
@@ -4529,18 +4145,6 @@
       "sortIndex": 4
     },
     {
-      "id": "md80-spot-05-mcdonnell-douglas-md-90",
-      "aircraftId": "md80",
-      "role": "spot",
-      "variant": "McDonnell Douglas MD-90",
-      "sheetRow": 82,
-      "sourceFile": "McDonnell-Douglas-MD-90__white.jpg",
-      "publicPath": "/assets/aircraft/md80/spot__mcdonnell-douglas-md-90_05.jpg",
-      "attribution": "User provided (Norebbo pack)",
-      "matchedBy": "sheet-stem:McDonnell-Douglas-MD-90→row 82",
-      "sortIndex": 5
-    },
-    {
       "id": "saab340-diagram-01-saab-340b",
       "aircraftId": "saab340",
       "role": "diagram",
@@ -4689,42 +4293,6 @@
           "sortIndex": 1
         },
         {
-          "id": "a220-spot-02-bombardier-cs300-airbus-a220-300",
-          "aircraftId": "a220",
-          "role": "spot",
-          "variant": "Bombardier CS300 (Airbus A220-300)",
-          "sheetRow": 106,
-          "sourceFile": "Bombardier-CS300-Airbus-A220-300__ge-white.jpg",
-          "publicPath": "/assets/aircraft/a220/spot__bombardier-cs300-airbus-a220-300_02.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Bombardier-CS300-Airbus-A220-300→row 106",
-          "sortIndex": 2
-        },
-        {
-          "id": "a220-spot-03-bombardier-cs300-airbus-a220-300",
-          "aircraftId": "a220",
-          "role": "spot",
-          "variant": "Bombardier CS300 (Airbus A220-300)",
-          "sheetRow": 106,
-          "sourceFile": "Bombardier-CS300-Airbus-A220-300__pw-leap-neo-white.jpg",
-          "publicPath": "/assets/aircraft/a220/spot__bombardier-cs300-airbus-a220-300_03.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Bombardier-CS300-Airbus-A220-300→row 106",
-          "sortIndex": 3
-        },
-        {
-          "id": "a220-spot-04-bombardier-cs300-airbus-a220-300",
-          "aircraftId": "a220",
-          "role": "spot",
-          "variant": "Bombardier CS300 (Airbus A220-300)",
-          "sheetRow": 106,
-          "sourceFile": "Bombardier-CS300-Airbus-A220-300__pw-white.jpg",
-          "publicPath": "/assets/aircraft/a220/spot__bombardier-cs300-airbus-a220-300_04.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Bombardier-CS300-Airbus-A220-300→row 106",
-          "sortIndex": 4
-        },
-        {
           "id": "a220-spot-05-bombardier-cs300-airbus-a220-300",
           "aircraftId": "a220",
           "role": "spot",
@@ -4854,18 +4422,6 @@
     },
     "a320": {
       "spot": [
-        {
-          "id": "a320-spot-01-airbus-a318-with-pratt-whitney-and-cfm56-engines",
-          "aircraftId": "a320",
-          "role": "spot",
-          "variant": "Airbus A318 with Pratt & Whitney and CFM56 engines",
-          "sheetRow": 83,
-          "sourceFile": "Airbus-A318-with-Pratt-Whitney-and-CFM56-engines__pw-white.jpg",
-          "publicPath": "/assets/aircraft/a320/spot__airbus-a318-with-pratt-whitney-and-cfm56-engines_01.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Airbus-A318-with-Pratt-Whitney-and-CFM56-engines→row 83",
-          "sortIndex": 1
-        },
         {
           "id": "a320-spot-02-airbus-a318-with-pratt-whitney-and-cfm56-engines",
           "aircraftId": "a320",
@@ -5421,30 +4977,6 @@
           "sortIndex": 2
         },
         {
-          "id": "a330-spot-03-airbus-a330-200-with-pratt-whitney-engines",
-          "aircraftId": "a330",
-          "role": "spot",
-          "variant": "Airbus A330-200 with Pratt & Whitney engines",
-          "sheetRow": 104,
-          "sourceFile": "Airbus-A330-200-with-Pratt-Whitney-engines__white.jpg",
-          "publicPath": "/assets/aircraft/a330/spot__airbus-a330-200-with-pratt-whitney-engines_03.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Airbus-A330-200-with-Pratt-Whitney-engines→row 104",
-          "sortIndex": 3
-        },
-        {
-          "id": "a330-spot-04-airbus-a330-200-with-rolls-royce-engines",
-          "aircraftId": "a330",
-          "role": "spot",
-          "variant": "Airbus A330-200 with Rolls Royce engines",
-          "sheetRow": 131,
-          "sourceFile": "Airbus-A330-200-with-Rolls-Royce-engines__pw-white.jpg",
-          "publicPath": "/assets/aircraft/a330/spot__airbus-a330-200-with-rolls-royce-engines_04.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Airbus-A330-200-with-Rolls-Royce-engines→row 131",
-          "sortIndex": 4
-        },
-        {
           "id": "a330-spot-05-airbus-a330-200-with-rolls-royce-engines",
           "aircraftId": "a330",
           "role": "spot",
@@ -5455,18 +4987,6 @@
           "attribution": "User provided (Norebbo pack)",
           "matchedBy": "sheet-stem:Airbus-A330-200-with-Rolls-Royce-engines→row 131",
           "sortIndex": 5
-        },
-        {
-          "id": "a330-spot-06-airbus-a330-200-with-rolls-royce-engines",
-          "aircraftId": "a330",
-          "role": "spot",
-          "variant": "Airbus A330-200 with Rolls Royce engines",
-          "sheetRow": 131,
-          "sourceFile": "Airbus-A330-200-with-Rolls-Royce-engines__white.jpg",
-          "publicPath": "/assets/aircraft/a330/spot__airbus-a330-200-with-rolls-royce-engines_06.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Airbus-A330-200-with-Rolls-Royce-engines→row 131",
-          "sortIndex": 6
         },
         {
           "id": "a330-spot-07-airbus-a330-200f-with-pratt-whitney-and-rolls-royce-engines",
@@ -5529,30 +5049,6 @@
           "sortIndex": 11
         },
         {
-          "id": "a330-spot-12-airbus-a330-300-with-all-three-engine-options",
-          "aircraftId": "a330",
-          "role": "spot",
-          "variant": "Airbus A330-300 with all three engine options",
-          "sheetRow": 103,
-          "sourceFile": "Airbus-A330-300-with-all-three-engine-options__white.jpg",
-          "publicPath": "/assets/aircraft/a330/spot__airbus-a330-300-with-all-three-engine-options_12.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Airbus-A330-300-with-all-three-engine-options→row 103",
-          "sortIndex": 12
-        },
-        {
-          "id": "a330-spot-13-airbus-a330-300-with-all-three-engine-options",
-          "aircraftId": "a330",
-          "role": "spot",
-          "variant": "Airbus A330-300 with all three engine options",
-          "sheetRow": 103,
-          "sourceFile": "Airbus-A330-300-with-all-three-engine-options__winglets-white.jpg",
-          "publicPath": "/assets/aircraft/a330/spot__airbus-a330-300-with-all-three-engine-options_13.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Airbus-A330-300-with-all-three-engine-options→row 103",
-          "sortIndex": 13
-        },
-        {
           "id": "a330-spot-14-airbus-a330-800-neo",
           "aircraftId": "a330",
           "role": "spot",
@@ -5563,18 +5059,6 @@
           "attribution": "User provided (Norebbo pack)",
           "matchedBy": "sheet-stem:Airbus-A330-800-NEO→row 73",
           "sortIndex": 14
-        },
-        {
-          "id": "a330-spot-15-airbus-a330-900-neo",
-          "aircraftId": "a330",
-          "role": "spot",
-          "variant": "Airbus A330-900 NEO",
-          "sheetRow": 74,
-          "sourceFile": "Airbus-A330-900-NEO__white.jpg",
-          "publicPath": "/assets/aircraft/a330/spot__airbus-a330-900-neo_15.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Airbus-A330-900-NEO→row 74",
-          "sortIndex": 15
         }
       ],
       "diagram": [
@@ -5716,30 +5200,6 @@
           "sortIndex": 1
         },
         {
-          "id": "a340-spot-02-airbus-a340-300-and-a340-300x",
-          "aircraftId": "a340",
-          "role": "spot",
-          "variant": "Airbus A340-300 and A340-300X",
-          "sheetRow": 101,
-          "sourceFile": "Airbus-A340-300-and-A340-300X__ge-white.jpg",
-          "publicPath": "/assets/aircraft/a340/spot__airbus-a340-300-and-a340-300x_02.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Airbus-A340-300-and-A340-300X→row 101",
-          "sortIndex": 2
-        },
-        {
-          "id": "a340-spot-03-airbus-a340-300-and-a340-300x",
-          "aircraftId": "a340",
-          "role": "spot",
-          "variant": "Airbus A340-300 and A340-300X",
-          "sheetRow": 101,
-          "sourceFile": "Airbus-A340-300-and-A340-300X__no-winglets-white.jpg",
-          "publicPath": "/assets/aircraft/a340/spot__airbus-a340-300-and-a340-300x_03.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Airbus-A340-300-and-A340-300X→row 101",
-          "sortIndex": 3
-        },
-        {
           "id": "a340-spot-04-airbus-a340-300-and-a340-300x",
           "aircraftId": "a340",
           "role": "spot",
@@ -5750,18 +5210,6 @@
           "attribution": "User provided (Norebbo pack)",
           "matchedBy": "sheet-stem:Airbus-A340-300-and-A340-300X→row 101",
           "sortIndex": 4
-        },
-        {
-          "id": "a340-spot-05-airbus-a340-500",
-          "aircraftId": "a340",
-          "role": "spot",
-          "variant": "Airbus A340-500",
-          "sheetRow": 96,
-          "sourceFile": "Airbus-A340-500__white.jpg",
-          "publicPath": "/assets/aircraft/a340/spot__airbus-a340-500_05.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Airbus-A340-500→row 96",
-          "sortIndex": 5
         },
         {
           "id": "a340-spot-06-airbus-a340-600",
@@ -6255,30 +5703,6 @@
           "sortIndex": 4
         },
         {
-          "id": "b737-spot-05-boeing-737-300",
-          "aircraftId": "b737",
-          "role": "spot",
-          "variant": "Boeing 737-300",
-          "sheetRow": 66,
-          "sourceFile": "Boeing-737-300__white.jpg",
-          "publicPath": "/assets/aircraft/b737/spot__boeing-737-300_05.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Boeing-737-300→row 66",
-          "sortIndex": 5
-        },
-        {
-          "id": "b737-spot-06-boeing-737-300",
-          "aircraftId": "b737",
-          "role": "spot",
-          "variant": "Boeing 737-300",
-          "sheetRow": 66,
-          "sourceFile": "Boeing-737-300__winglets-white.jpg",
-          "publicPath": "/assets/aircraft/b737/spot__boeing-737-300_06.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Boeing-737-300→row 66",
-          "sortIndex": 6
-        },
-        {
           "id": "b737-spot-07-boeing-737-400-and-737-400sf-combi",
           "aircraftId": "b737",
           "role": "spot",
@@ -6433,18 +5857,6 @@
           "attribution": "User provided (Norebbo pack)",
           "matchedBy": "sheet-stem:Boeing-737-800→row 24",
           "sortIndex": 19
-        },
-        {
-          "id": "b737-spot-20-boeing-737-800",
-          "aircraftId": "b737",
-          "role": "spot",
-          "variant": "Boeing 737-800",
-          "sheetRow": 24,
-          "sourceFile": "Boeing-737-800__white.jpg",
-          "publicPath": "/assets/aircraft/b737/spot__boeing-737-800_20.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Boeing-737-800→row 24",
-          "sortIndex": 20
         },
         {
           "id": "b737-spot-21-boeing-737-800",
@@ -6898,18 +6310,6 @@
           "sortIndex": 6
         },
         {
-          "id": "b747-spot-07-boeing-747-300",
-          "aircraftId": "b747",
-          "role": "spot",
-          "variant": "Boeing 747-300",
-          "sheetRow": 44,
-          "sourceFile": "Boeing-747-300__neo-white.jpg",
-          "publicPath": "/assets/aircraft/b747/spot__boeing-747-300_07.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Boeing-747-300→row 44",
-          "sortIndex": 7
-        },
-        {
           "id": "b747-spot-08-boeing-747-300",
           "aircraftId": "b747",
           "role": "spot",
@@ -6932,18 +6332,6 @@
           "attribution": "User provided (Norebbo pack)",
           "matchedBy": "sheet-stem:Boeing-747-300→row 44",
           "sortIndex": 9
-        },
-        {
-          "id": "b747-spot-10-boeing-747-300",
-          "aircraftId": "b747",
-          "role": "spot",
-          "variant": "Boeing 747-300",
-          "sheetRow": 44,
-          "sourceFile": "Boeing-747-300__white.jpg",
-          "publicPath": "/assets/aircraft/b747/spot__boeing-747-300_10.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Boeing-747-300→row 44",
-          "sortIndex": 10
         },
         {
           "id": "b747-spot-11-boeing-747-400-with-general-electric-engines",
@@ -7289,54 +6677,6 @@
           "sortIndex": 5
         },
         {
-          "id": "b757-spot-06-boeing-757-300",
-          "aircraftId": "b757",
-          "role": "spot",
-          "variant": "Boeing 757-300",
-          "sheetRow": 94,
-          "sourceFile": "Boeing-757-300__pw-leap-neo-white.jpg",
-          "publicPath": "/assets/aircraft/b757/spot__boeing-757-300_06.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Boeing-757-300→row 94",
-          "sortIndex": 6
-        },
-        {
-          "id": "b757-spot-07-boeing-757-300",
-          "aircraftId": "b757",
-          "role": "spot",
-          "variant": "Boeing 757-300",
-          "sheetRow": 94,
-          "sourceFile": "Boeing-757-300__pw-white.jpg",
-          "publicPath": "/assets/aircraft/b757/spot__boeing-757-300_07.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Boeing-757-300→row 94",
-          "sortIndex": 7
-        },
-        {
-          "id": "b757-spot-08-boeing-757-300",
-          "aircraftId": "b757",
-          "role": "spot",
-          "variant": "Boeing 757-300",
-          "sheetRow": 94,
-          "sourceFile": "Boeing-757-300__rr-white.jpg",
-          "publicPath": "/assets/aircraft/b757/spot__boeing-757-300_08.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Boeing-757-300→row 94",
-          "sortIndex": 8
-        },
-        {
-          "id": "b757-spot-09-boeing-757-300",
-          "aircraftId": "b757",
-          "role": "spot",
-          "variant": "Boeing 757-300",
-          "sheetRow": 94,
-          "sourceFile": "Boeing-757-300__white.jpg",
-          "publicPath": "/assets/aircraft/b757/spot__boeing-757-300_09.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Boeing-757-300→row 94",
-          "sortIndex": 9
-        },
-        {
           "id": "b757-spot-10-boeing-757-300",
           "aircraftId": "b757",
           "role": "spot",
@@ -7452,18 +6792,6 @@
           "sortIndex": 2
         },
         {
-          "id": "b767-spot-03-boeing-767-300-including-freighter-versions",
-          "aircraftId": "b767",
-          "role": "spot",
-          "variant": "Boeing 767-300 (including freighter versions)",
-          "sheetRow": 125,
-          "sourceFile": "Boeing-767-300-including-freighter-versions__white.jpg",
-          "publicPath": "/assets/aircraft/b767/spot__boeing-767-300-including-freighter-versions_03.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Boeing-767-300-including-freighter-versions→row 125",
-          "sortIndex": 3
-        },
-        {
           "id": "b767-spot-04-boeing-767-300-including-freighter-versions",
           "aircraftId": "b767",
           "role": "spot",
@@ -7553,18 +6881,6 @@
           "attribution": "User provided (Norebbo pack)",
           "matchedBy": "sheet-stem:Boeing-777-200→row 136",
           "sortIndex": 1
-        },
-        {
-          "id": "b777-spot-02-boeing-777-300",
-          "aircraftId": "b777",
-          "role": "spot",
-          "variant": "Boeing 777-300",
-          "sheetRow": 130,
-          "sourceFile": "Boeing-777-300__pw-white.jpg",
-          "publicPath": "/assets/aircraft/b777/spot__boeing-777-300_02.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Boeing-777-300→row 130",
-          "sortIndex": 2
         },
         {
           "id": "b777-spot-03-boeing-777-300",
@@ -7694,18 +7010,6 @@
     },
     "b787": {
       "spot": [
-        {
-          "id": "b787-spot-01-boeing-787-10",
-          "aircraftId": "b787",
-          "role": "spot",
-          "variant": "Boeing 787-10",
-          "sheetRow": 90,
-          "sourceFile": "Boeing-787-10__white.jpg",
-          "publicPath": "/assets/aircraft/b787/spot__boeing-787-10_01.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Boeing-787-10→row 90",
-          "sortIndex": 1
-        },
         {
           "id": "b787-spot-02-boeing-787-8",
           "aircraftId": "b787",
@@ -7859,18 +7163,6 @@
           "attribution": "User provided (Norebbo pack)",
           "matchedBy": "sheet-stem:Boeing-C-17-Globemaster-III→row 13",
           "sortIndex": 1
-        },
-        {
-          "id": "c17-spot-02-boeing-c-17-globemaster-iii",
-          "aircraftId": "c17",
-          "role": "spot",
-          "variant": "Boeing C-17 Globemaster III",
-          "sheetRow": 13,
-          "sourceFile": "Boeing-C-17-Globemaster-III__winglets-white.jpg",
-          "publicPath": "/assets/aircraft/c17/spot__boeing-c-17-globemaster-iii_02.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Boeing-C-17-Globemaster-III→row 13",
-          "sortIndex": 2
         }
       ],
       "diagram": [
@@ -8186,30 +7478,6 @@
           "sortIndex": 1
         },
         {
-          "id": "dash8-spot-02-de-havilland-dhc-8-200-dash-8",
-          "aircraftId": "dash8",
-          "role": "spot",
-          "variant": "De Havilland DHC-8-200 (Dash 8)",
-          "sheetRow": 84,
-          "sourceFile": "De-Havilland-DHC-8-200-Dash-8__white.jpg",
-          "publicPath": "/assets/aircraft/dash8/spot__de-havilland-dhc-8-200-dash-8_02.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:De-Havilland-DHC-8-200-Dash-8→row 84",
-          "sortIndex": 2
-        },
-        {
-          "id": "dash8-spot-03-de-havilland-dhc-8-300",
-          "aircraftId": "dash8",
-          "role": "spot",
-          "variant": "De Havilland DHC-8-300",
-          "sheetRow": 76,
-          "sourceFile": "De-Havilland-DHC-8-300__pw-white.jpg",
-          "publicPath": "/assets/aircraft/dash8/spot__de-havilland-dhc-8-300_03.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:De-Havilland-DHC-8-300→row 76",
-          "sortIndex": 3
-        },
-        {
           "id": "dash8-spot-04-de-havilland-dhc-8-300",
           "aircraftId": "dash8",
           "role": "spot",
@@ -8290,18 +7558,6 @@
           "sortIndex": 1
         },
         {
-          "id": "dc10-spot-02-mcdonnell-douglas-dc-10-30",
-          "aircraftId": "dc10",
-          "role": "spot",
-          "variant": "McDonnell Douglas DC-10-30",
-          "sheetRow": 137,
-          "sourceFile": "McDonnell-Douglas-DC-10-30__pw-white.jpg",
-          "publicPath": "/assets/aircraft/dc10/spot__mcdonnell-douglas-dc-10-30_02.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:McDonnell-Douglas-DC-10-30→row 137",
-          "sortIndex": 2
-        },
-        {
           "id": "dc10-spot-03-mcdonnell-douglas-dc-10-30",
           "aircraftId": "dc10",
           "role": "spot",
@@ -8312,18 +7568,6 @@
           "attribution": "User provided (Norebbo pack)",
           "matchedBy": "sheet-stem:McDonnell-Douglas-DC-10-30→row 137",
           "sortIndex": 3
-        },
-        {
-          "id": "dc10-spot-04-mcdonnell-douglas-dc-10-30",
-          "aircraftId": "dc10",
-          "role": "spot",
-          "variant": "McDonnell Douglas DC-10-30",
-          "sheetRow": 137,
-          "sourceFile": "McDonnell-Douglas-DC-10-30__winglets-white.jpg",
-          "publicPath": "/assets/aircraft/dc10/spot__mcdonnell-douglas-dc-10-30_04.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:McDonnell-Douglas-DC-10-30→row 137",
-          "sortIndex": 4
         }
       ],
       "diagram": [
@@ -9342,30 +8586,6 @@
     "mc21": {
       "spot": [
         {
-          "id": "mc21-spot-01-irkut-mc-21-300",
-          "aircraftId": "mc21",
-          "role": "spot",
-          "variant": "Irkut MC-21-300",
-          "sheetRow": 29,
-          "sourceFile": "Irkut-MC-21-300__ge-white.jpg",
-          "publicPath": "/assets/aircraft/mc21/spot__irkut-mc-21-300_01.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Irkut-MC-21-300→row 29",
-          "sortIndex": 1
-        },
-        {
-          "id": "mc21-spot-02-irkut-mc-21-300",
-          "aircraftId": "mc21",
-          "role": "spot",
-          "variant": "Irkut MC-21-300",
-          "sheetRow": 29,
-          "sourceFile": "Irkut-MC-21-300__pw-leap-neo-white.jpg",
-          "publicPath": "/assets/aircraft/mc21/spot__irkut-mc-21-300_02.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:Irkut-MC-21-300→row 29",
-          "sortIndex": 2
-        },
-        {
           "id": "mc21-spot-03-irkut-mc-21-300",
           "aircraftId": "mc21",
           "role": "spot",
@@ -9498,18 +8718,6 @@
           "attribution": "User provided (Norebbo pack)",
           "matchedBy": "sheet-stem:McDonnell-Douglas-MD-87→row 50",
           "sortIndex": 4
-        },
-        {
-          "id": "md80-spot-05-mcdonnell-douglas-md-90",
-          "aircraftId": "md80",
-          "role": "spot",
-          "variant": "McDonnell Douglas MD-90",
-          "sheetRow": 82,
-          "sourceFile": "McDonnell-Douglas-MD-90__white.jpg",
-          "publicPath": "/assets/aircraft/md80/spot__mcdonnell-douglas-md-90_05.jpg",
-          "attribution": "User provided (Norebbo pack)",
-          "matchedBy": "sheet-stem:McDonnell-Douglas-MD-90→row 82",
-          "sortIndex": 5
         }
       ],
       "diagram": [
@@ -9761,7 +8969,7 @@
   ],
   "stats": {
     "sourceFiles": 392,
-    "matched": 389,
+    "matched": 356,
     "unmatched": 3,
     "aircraftCovered": 56
   }
