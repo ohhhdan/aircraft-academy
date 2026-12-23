@@ -76,6 +76,11 @@ export function getCatalogPhotos(ac: Aircraft): {
   };
 }
 
+/** Painted Norebbo livery plates for an aircraft, in catalog order. */
+export function getCatalogLiveries(ac: Aircraft): PhotoCatalogEntry[] {
+  return catalogSpots(ac.id).filter((s) => /__livery-/i.test(s.sourceFile));
+}
+
 function pickFromEntries(
   entries: PhotoCatalogEntry[],
   variant?: string,
@@ -89,7 +94,8 @@ function pickFromEntries(
 
   // Exact `__white` suffix (not pw-white / freighter-white / etc.)
   const exactWhite = entries.filter((s) => /__white\.(jpe?g|png|webp)$/i.test(s.sourceFile));
-  const pool = exactWhite.length ? exactWhite : entries;
+  const withoutLivery = entries.filter((s) => !/__livery-/i.test(s.sourceFile));
+  const pool = exactWhite.length ? exactWhite : withoutLivery.length ? withoutLivery : entries;
 
   const score = (s: PhotoCatalogEntry) => {
     const f = s.sourceFile.toLowerCase();
@@ -156,7 +162,9 @@ export function getDiagramUrl(ac: Aircraft): { url: string; attribution?: string
     return { url: line.publicPath, attribution: line.attribution };
   }
   // Fall back to a spot white plate if that's all we have
-  const spot = catalogSpots(ac.id)[0];
+  const spots = catalogSpots(ac.id);
+  const spot = spots.find((s) => /__white\./i.test(s.sourceFile))
+    ?? spots.find((s) => !/__livery-/i.test(s.sourceFile));
   if (spot) {
     return { url: spot.publicPath, attribution: spot.attribution };
   }

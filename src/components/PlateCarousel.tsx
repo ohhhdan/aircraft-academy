@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { Aircraft } from '../types';
 import { useMedia } from '../context/MediaContext';
+import { getCatalogLiveries } from '../utils/data';
 
 interface Slide {
   key: string;
@@ -17,10 +18,19 @@ export function PlateCarousel({ aircraft, height = 240 }: PlateCarouselProps) {
   const { getSpotPhoto, getDiagram } = useMedia();
   const photo = getSpotPhoto(aircraft);
   const diagram = getDiagram(aircraft);
+  const liveries = getCatalogLiveries(aircraft);
 
   const slides: Slide[] = [];
   if (photo.url) {
     slides.push({ key: 'photo', url: photo.url, alt: `${aircraft.family} photo` });
+  }
+  for (const livery of liveries) {
+    if (livery.publicPath === photo.url) continue;
+    slides.push({
+      key: livery.id,
+      url: livery.publicPath,
+      alt: `${aircraft.family} ${livery.variant ?? 'livery'}`,
+    });
   }
   if (diagram?.url) {
     slides.push({ key: 'diagram', url: diagram.url, alt: `${aircraft.family} diagram` });
@@ -73,7 +83,7 @@ export function PlateCarousel({ aircraft, height = 240 }: PlateCarouselProps) {
           </>
         )}
       </div>
-      {canNav && (
+      {canNav && slides.length <= 12 && (
         <div className="plate-carousel-dots" role="tablist" aria-label="Images">
           {slides.map((s, i) => (
             <button

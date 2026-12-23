@@ -10,6 +10,7 @@ Each spreadsheet aircraft has an **image stem**. Name files:
 {Sheet-Stem}__white.jpg
 {Sheet-Stem}__line-drawing.jpg
 {Sheet-Stem}__comparison.jpg
+{Sheet-Stem}__livery-{airline}-{detail}.jpg
 ```
 
 Examples (from the current pack):
@@ -28,7 +29,10 @@ Roles:
 
 - `__white` / `__line-drawing` / `__blueprint` → **diagram**
 - `__comparison` / `__vs` → **comparison** (side-by-side variant feature)
+- `__livery-` → **spot** photo (Learn carousel; quiz still prefers `__white`)
 - anything else → **spot** photo
+
+Download painted airline side views with `npm run download-norebbo-liveries`.
 
 Aircraft **id** names still work (`b737.jpg`, `c909_diagram.png`, etc.).
 
