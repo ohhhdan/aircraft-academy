@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useApp } from '../context/AppContext';
 import type { LessonCompleteResult } from '../context/AppContext';
@@ -14,6 +14,7 @@ import { useMedia } from '../context/MediaContext';
 import { aircraft, getAircraftById, pickRandom, shuffle } from '../utils/data';
 import { getNodeById, XP_PER_CORRECT } from '../content/lessonPath';
 import { spotterLearnMore, spotterTell } from '../utils/learnMore';
+import { variantGroups, type Variant } from '../utils/variants';
 import type { Aircraft, CategoryGroup } from '../types';
 
 type Mode = 'easy' | 'hard';
@@ -24,13 +25,17 @@ interface AnswerFeedback {
   explanation: string;
   learnMore?: React.ReactNode;
   xp?: number;
-  /** Wrong answer with tries left — retry only, don't advance */
+  /** Wrong answer with tries left  -  retry only, don't advance */
   canRetry?: boolean;
-  /** Wrong answer out of tries — show Next */
+  /** Wrong answer out of tries  -  show Next */
   canAdvance?: boolean;
 }
 
 const MAX_ATTEMPTS = 3;
+
+function tellLine(mode: Mode, tell: string) {
+  return mode === 'hard' ? tell : `Spot it by the ${tell}.`;
+}
 
 export function SpotterPage() {
   const [params] = useSearchParams();
@@ -59,6 +64,7 @@ export function SpotterPage() {
   const [current, setCurrent] = useState<Aircraft | null>(null);
   const [options, setOptions] = useState<Aircraft[]>([]);
   const [variantOptions, setVariantOptions] = useState<string[]>([]);
+  const [variant, setVariant] = useState<Variant | null>(null);
   const [answered, setAnswered] = useState(false);
   const [chosen, setChosen] = useState<string | null>(null);
   const [feedback, setFeedback] = useState<AnswerFeedback | null>(null);
@@ -71,9 +77,12 @@ export function SpotterPage() {
   const [attempts, setAttempts] = useState(0);
   const [eliminated, setEliminated] = useState<string[]>([]);
   const [revealCorrect, setRevealCorrect] = useState(false);
-  const totalRounds = practiceMistakes
-    ? Math.min(10, Math.max(4, state.mistakeAircraftIds.length || 8))
-    : node?.sessionSize ?? 10;
+  const familyGroup = variantGroups.find((g) => g.id === params.get('family'));
+  const totalRounds = familyGroup
+    ? Math.min(10, familyGroup.variants.length * 2)
+    : practiceMistakes
+      ? Math.min(10, Math.max(4, state.mistakeAircraftIds.length || 8))
+      : node?.sessionSize ?? 10;
 
   const pool = useMemo(() => {
     if (practiceMistakes && state.mistakeAircraftIds.length > 0) {
@@ -95,14 +104,30 @@ export function SpotterPage() {
   const correctAnswer = current
     ? mode === 'easy'
       ? current.family
-      : current.variants[0]
+      : variant?.name ?? ''
     : '';
 
   const photo = useMemo(() => {
     if (!current) return null;
-    const variant = mode === 'hard' ? current.variants[0] : undefined;
-    return getSpotPhoto(current, variant);
-  }, [current, mode, getSpotPhoto]);
+    if (mode === 'hard') return variant ? { url: variant.image, attribution: '' } : null;
+    return getSpotPhoto(current);
+  }, [current, mode, variant, getSpotPhoto]);
+
+  const [photoState, setPhotoState] = useState<{ url: string; ok: boolean } | null>(null);
+  const feedbackRef = useRef<HTMLDivElement>(null);
+  const photoReady = Boolean(photo?.url) && photoState?.url === photo?.url && photoState?.ok === true;
+  const photoFailed =
+    Boolean(photo) && (!photo?.url || (photoState?.url === photo.url && photoState?.ok === false));
+
+  // Start every question (and the setup and result screens) at the top
+  useLayoutEffect(() => {
+    window.scrollTo(0, 0);
+  }, [phase, round, current]);
+
+  // Bring the answer feedback into view if it lands below the fold
+  useEffect(() => {
+    if (feedback) feedbackRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }, [feedback]);
 
   const resetQuestion = useCallback(() => {
     setAnswered(false);
@@ -123,6 +148,30 @@ export function SpotterPage() {
   };
 
   const startRound = useCallback(() => {
+    if (mode === 'hard') {
+      // One family per question, so every wrong answer is a close relative
+      const inCategory = variantGroups.filter((g) =>
+        g.aircraftIds.some((id) => getAircraftById(id)?.categoryGroup === groupParam)
+      );
+      const groups = familyGroup ? [familyGroup] : inCategory.length ? inCategory : variantGroups;
+      const group = shuffle(groups)[0];
+      const next = shuffle(group.variants.filter((v) => v.name !== variant?.name))[0];
+      const others = pickRandom(
+        group.variants.filter((v) => v.name !== next.name),
+        3
+      );
+      setVariant(next);
+      setCurrent(getAircraftById(group.aircraftIds[0]) ?? null);
+      setVariantOptions(shuffle([next, ...others]).map((v) => v.name));
+      setLostLifeThisQuestion(false);
+      setAttempts(0);
+      setEliminated([]);
+      setRevealCorrect(false);
+      resetQuestion();
+      setPhase('exercise');
+      startExercise('spotter');
+      return;
+    }
     // Prefer unresolved mistakes first when practicing weak spots
     let target: Aircraft;
     if (practiceMistakes && state.mistakeAircraftIds.length > 0) {
@@ -148,13 +197,6 @@ export function SpotterPage() {
     }
     setCurrent(target);
     setOptions(shuffle([target, ...distractors.slice(0, 3)]));
-    if (mode === 'hard') {
-      const wrongVariants = pickRandom(
-        pool.filter((a) => a.id !== target.id),
-        3
-      ).flatMap((a) => a.variants.slice(0, 1));
-      setVariantOptions(shuffle([target.variants[0], ...wrongVariants.slice(0, 3)]));
-    }
     setLostLifeThisQuestion(false);
     setAttempts(0);
     setEliminated([]);
@@ -162,7 +204,7 @@ export function SpotterPage() {
     resetQuestion();
     setPhase('exercise');
     startExercise('spotter');
-  }, [mode, startExercise, resetQuestion, pool, practiceMistakes, state.mistakeAircraftIds]);
+  }, [mode, startExercise, resetQuestion, pool, practiceMistakes, state.mistakeAircraftIds, familyGroup, groupParam, variant]);
 
   const handleAnswer = (answer: string) => {
     if (answered || !current || eliminated.includes(answer)) return;
@@ -179,11 +221,12 @@ export function SpotterPage() {
         setXpPop((n) => n + 1);
         clearMistake(current.id);
       }
-      const tell = spotterTell(current);
+      const tell = mode === 'hard' && variant ? variant.tell : spotterTell(current);
+      const nick = mode === 'easy' && current.nickname ? `"${current.nickname}". ` : '';
       setFeedback({
         ok: true,
         xp: firstTry ? XP_PER_CORRECT : undefined,
-        explanation: `This is the ${correctAnswer}. ${current.nickname ? `"${current.nickname}" — ` : ''}Logged. Spot it by the ${tell}.`,
+        explanation: `This is the ${correctAnswer}. ${nick}Logged. ${tellLine(mode, tell)}`,
       });
       return;
     }
@@ -197,22 +240,47 @@ export function SpotterPage() {
       recordMistake(current.id);
     }
 
-    const tell = spotterTell(current);
+    const tell = mode === 'hard' && variant ? variant.tell : spotterTell(current);
     if (nextAttempts >= MAX_ATTEMPTS) {
       setRevealCorrect(true);
       setFeedback({
         ok: false,
         canAdvance: true,
-        explanation: `The answer is ${correctAnswer}. You chose ${answer}. Spot it by the ${tell}.`,
-        learnMore: spotterLearnMore(current, preferences.showLearnLinks),
+        explanation: `The answer is ${correctAnswer}. You chose ${answer}. ${tellLine(mode, tell)}`,
+        learnMore: mode === 'easy' ? spotterLearnMore(current, preferences.showLearnLinks) : undefined,
+      });
+    } else if (nextAttempts === 1) {
+      setFeedback({
+        ok: false,
+        canRetry: true,
+        explanation: '',
       });
     } else {
       setFeedback({
         ok: false,
         canRetry: true,
-        explanation: `Not ${answer}. Try again — ${MAX_ATTEMPTS - nextAttempts} ${MAX_ATTEMPTS - nextAttempts === 1 ? 'try' : 'tries'} left before the answer is shown.`,
+        explanation: mode === 'hard' ? `Hint: ${tell}` : `Hint: look for ${tell}.`,
       });
     }
+  };
+
+  const showAnswer = () => {
+    if (!current || revealCorrect) return;
+    if (!lostLifeThisQuestion) {
+      loseLife();
+      setLostLifeThisQuestion(true);
+      recordMistake(current.id);
+    }
+    setRevealCorrect(true);
+    setAnswered(true);
+    setAttempts(MAX_ATTEMPTS);
+    const tell = mode === 'hard' && variant ? variant.tell : spotterTell(current);
+    setFeedback({
+      ok: false,
+      canAdvance: true,
+      explanation: `The answer is ${correctAnswer}. ${tellLine(mode, tell)} (0 XP)`,
+      learnMore: mode === 'easy' ? spotterLearnMore(current, preferences.showLearnLinks) : undefined,
+    });
   };
 
   const finishLesson = (finalFirstTry: number) => {
@@ -249,20 +317,20 @@ export function SpotterPage() {
         </h2>
         <p className="text-faint" style={{ maxWidth: 520, textWrap: 'pretty' }}>
           {practiceMistakes
-            ? `Review the ${state.mistakeAircraftIds.length} aircraft you missed recently — first-try correct clears them from the queue.`
+            ? `Review the ${state.mistakeAircraftIds.length} aircraft you missed recently. First-try correct clears them from the queue.`
             : node
               ? node.subtitle
-              : 'Look at each photo and tap the matching aircraft. Wrong answers cost a heart — you can try again.'}
+              : 'Look at each photo and tap the matching aircraft. Wrong answers cost a heart. You can try again.'}
         </p>
 
         <div className="wire-copy" style={{ marginTop: 18, maxWidth: 520 }}>
           <div className="timestamp">How it works</div>
           Study the photo, then choose the aircraft name from the four options.
           {mode === 'hard'
-            ? ' Pick the exact variant (for example 737-800 vs MAX).'
+            ? ` Pick the exact variant${familyGroup ? ` of the ${familyGroup.title}` : ''} (for example 737-800 vs MAX 8).`
             : ' Name the type (for example Boeing 737 or Airbus A320).'}
           {' '}
-          You get up to three tries — the correct answer is only shown after the third miss.
+          You get up to three tries. The correct answer is only shown after the third miss, or when you tap Show answer (0 XP).
           {' '}
           You&apos;ll see {totalRounds} photos this round.
         </div>
@@ -332,17 +400,30 @@ export function SpotterPage() {
         {round + 1} / {totalRounds}
       </div>
 
-      <div className="photo-frame">
-        {photo.url ? (
-          <img src={photo.url} alt="Aircraft for identification" />
-        ) : (
-          <div className="text-muted" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100%' }}>
-            Photo pending
+      <div className="quiz-layout">
+      <div className="photo-frame photo-frame--quiz">
+        {photoFailed ? (
+          <div className="photo-fallback" role="alert">
+            <p>This picture didn&apos;t load. Skipping it won&apos;t cost a heart.</p>
+            {!answered && attempts === 0 && (
+              <button type="button" className="btn btn-secondary pressable" onClick={startRound}>
+                Skip this picture
+              </button>
+            )}
           </div>
+        ) : (
+          <img
+            key={photo.url}
+            src={photo.url}
+            alt="Aircraft for identification"
+            onLoad={() => setPhotoState({ url: photo.url, ok: true })}
+            onError={() => setPhotoState({ url: photo.url, ok: false })}
+          />
         )}
       </div>
 
-      <div className="option-grid" style={{ marginTop: 20 }}>
+      <div className="quiz-side">
+      <div className="option-grid option-grid--quiz">
         {mode === 'easy'
           ? options.map((ac) => {
               const mark = optionMark(ac.family);
@@ -352,7 +433,7 @@ export function SpotterPage() {
                   type="button"
                   className={optionBtnClass(mark)}
                   onClick={() => handleAnswer(ac.family)}
-                  disabled={answered || eliminated.includes(ac.family)}
+                  disabled={!photoReady || answered || eliminated.includes(ac.family)}
                 >
                   <OptionContent label={ac.family} state={mark} />
                 </button>
@@ -366,7 +447,7 @@ export function SpotterPage() {
                   type="button"
                   className={optionBtnClass(mark)}
                   onClick={() => handleAnswer(v)}
-                  disabled={answered || eliminated.includes(v)}
+                  disabled={!photoReady || answered || eliminated.includes(v)}
                 >
                   <OptionContent label={v} state={mark} />
                 </button>
@@ -375,6 +456,7 @@ export function SpotterPage() {
       </div>
 
       {feedback && (
+        <div ref={feedbackRef} className="quiz-feedback-anchor">
         <QuizFeedback
           correct={feedback.ok}
           explanation={feedback.explanation}
@@ -382,9 +464,20 @@ export function SpotterPage() {
           xpGained={feedback.xp}
           onNext={feedback.ok || feedback.canAdvance ? nextRound : undefined}
           onRetry={feedback.canRetry ? resetQuestion : undefined}
+          onShowAnswer={feedback.canRetry && !revealCorrect ? showAnswer : undefined}
           nextLabel={round + 1 >= totalRounds ? 'Claim XP →' : 'Next →'}
         />
+        </div>
       )}
+      {!feedback && !revealCorrect && !photoFailed && (
+        <div style={{ marginTop: 16 }}>
+          <button type="button" className="btn btn-secondary pressable" onClick={showAnswer}>
+            Show answer (0 XP)
+          </button>
+        </div>
+      )}
+      </div>
+      </div>
     </div>
   );
 }
