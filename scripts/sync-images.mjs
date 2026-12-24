@@ -179,6 +179,10 @@ function loadNorebboCatalog() {
 }
 
 function detectRole(stemNorm) {
+  // Painted airline liveries stay spot photos, even when the source name says profile, vs, or comparison.
+  if (/\blivery\b/.test(stemNorm)) {
+    return 'spot';
+  }
   if (/\b(comparison|compare|vs|versus|side by side)\b/.test(stemNorm)) {
     return 'comparison';
   }
